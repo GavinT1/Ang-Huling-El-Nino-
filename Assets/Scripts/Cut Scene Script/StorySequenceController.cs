@@ -19,6 +19,7 @@ public class StorySequenceController : MonoBehaviour
     public class StoryStep
     {
         public string stepLabel;
+        public bool enableRain;           // Rain visuals + dialogue rain audio (audio waits until cutscene ends)
         public GameObject videoPanel;     // Drag UI video panel here (freezes game while active)
         public PlayableDirector cutscene; // Drag Timeline PlayableDirector here
         public Transform cameraAnchor;    // Drag BEDROOM CAM / KITCHEN CAM here
@@ -28,6 +29,16 @@ public class StorySequenceController : MonoBehaviour
     [Header("Opening Video (Optional)")]
     public GameObject introVideoPanel;
 
+    [Header("Weather / Rain Effect")]
+    [Tooltip("Drag your Rain ParticleSystem or Rain parent GameObject here")]
+    public GameObject rainEffectObject;
+    [Tooltip("Drag 'WE Light Inside Rain 4' directly here!")]
+    public AudioClip rainSoundClip;
+    [Range(0f, 1f)] public float rainVolume = 0.5f;
+    [Tooltip("Keep rain visuals & sound active during the playable item-hunt phase?")]
+    public bool playRainDuringItemHunt = true;
+    public AudioSource rainAudioSource;
+
     [Header("Camera")]
     public Camera mainCamera;
 
@@ -35,6 +46,14 @@ public class StorySequenceController : MonoBehaviour
     public GameObject dialoguePanel;
     public TMP_Text speakerText;
     public TMP_Text bodyText;
+
+    [Header("Typewriter Settings")]
+    public float charactersPerSecond = 45f;
+    public AudioSource typingAudioSource;
+    public AudioClip typingSoundClip;
+    [Range(0f, 1f)] public float typingVolume = 0.6f;
+    [Min(1)] public int playEveryNCharacters = 2;
+    public Vector2 pitchRange = new Vector2(0.95f, 1.05f);
 
     [Header("Player & NPC Control (Drag PLAYER and family memeber Here!)")]
     public GameObject playerObject;
@@ -62,12 +81,37 @@ public class StorySequenceController : MonoBehaviour
     private bool isInAfterItemsPhase = false;
     private Coroutine stepCoroutine;
 
+    // Typewriter state
+    private Coroutine typingCoroutine;
+    private bool isTyping = false;
+
     private Dictionary<GameObject, RuntimeAnimatorController> savedControllers = new Dictionary<GameObject, RuntimeAnimatorController>();
 
     void Start()
     {
         if (mainCamera == null) mainCamera = Camera.main;
         SetHorizontalCameraFollow(false);
+
+        if (typingAudioSource == null)
+        {
+            typingAudioSource = gameObject.AddComponent<AudioSource>();
+        }
+        typingAudioSource.playOnAwake = false;
+
+        if (rainAudioSource == null && rainSoundClip != null)
+        {
+            rainAudioSource = gameObject.AddComponent<AudioSource>();
+        }
+        if (rainAudioSource != null)
+        {
+            rainAudioSource.playOnAwake = false;
+            rainAudioSource.loop = true;
+            rainAudioSource.spatialBlend = 0f;
+            if (rainSoundClip != null) rainAudioSource.clip = rainSoundClip;
+            rainAudioSource.volume = rainVolume;
+        }
+
+        SetRainState(false, false);
 
         SaveAnimatorController(playerObject);
         foreach (GameObject npc in npcObjects)
@@ -103,9 +147,16 @@ public class StorySequenceController : MonoBehaviour
 
     void Update()
     {
-        if (isDialoguePlaying && Input.GetMouseButtonDown(0))
+        if (isDialoguePlaying && (Input.GetMouseButtonDown(0) || Input.GetKeyDown(KeyCode.Space)))
         {
-            AdvanceDialogue();
+            if (isTyping)
+            {
+                CompleteCurrentLine();
+            }
+            else
+            {
+                AdvanceDialogue();
+            }
         }
     }
 
@@ -120,13 +171,17 @@ public class StorySequenceController : MonoBehaviour
         currentStepIndex = index;
         isItemHuntActive = false;
         isDialoguePlaying = false;
+        StopTyping();
         dialoguePanel.SetActive(false);
         SetHorizontalCameraFollow(false);
 
-        // Lock movement AND mute AnimatorController for PLAYER + family memeber during cutscene
         SetAllCharactersControl(false, false);
 
         StoryStep step = activePhaseList[index];
+        bool hasCutsceneOrVideo = (step.videoPanel != null || step.cutscene != null);
+
+        // During cutscene/video: allow rain visuals if enabled, but keep script rain audio OFF so cutscene audio plays cleanly
+        SetRainState(step.enableRain, step.enableRain && !hasCutsceneOrVideo);
 
         if (mainCamera != null && step.cameraAnchor != null)
         {
@@ -189,7 +244,12 @@ public class StorySequenceController : MonoBehaviour
 
     private void StartDialogueForCurrentStep()
     {
-        List<DialogueLine> lines = activePhaseList[currentStepIndex].dialogueLines;
+        StoryStep currentStep = activePhaseList[currentStepIndex];
+
+        // Cutscene has finished—turn on both rain visuals and script rain audio for dialogue
+        SetRainState(currentStep.enableRain, currentStep.enableRain);
+
+        List<DialogueLine> lines = currentStep.dialogueLines;
 
         if (lines == null || lines.Count == 0)
         {
@@ -197,7 +257,6 @@ public class StorySequenceController : MonoBehaviour
             return;
         }
 
-        // Keep movement locked, and enable animations for PLAYER + family memeber during dialogue
         Time.timeScale = 1f;
         SetAllCharactersControl(false, true);
 
@@ -218,13 +277,107 @@ public class StorySequenceController : MonoBehaviour
         {
             DialogueLine next = lineQueue.Dequeue();
             speakerText.text = next.speaker;
-            bodyText.text = next.text;
+
+            StopTyping();
+            typingCoroutine = StartCoroutine(TypeLineRoutine(next.text));
         }
         else
         {
+            StopTyping();
             isDialoguePlaying = false;
             dialoguePanel.SetActive(false);
             PlayStep(currentStepIndex + 1);
+        }
+    }
+
+    private IEnumerator TypeLineRoutine(string line)
+    {
+        isTyping = true;
+        bodyText.text = line;
+        bodyText.ForceMeshUpdate();
+
+        int totalCharacters = bodyText.textInfo.characterCount;
+        bodyText.maxVisibleCharacters = 0;
+
+        float visibleCount = 0f;
+        int lastSoundCharIndex = -playEveryNCharacters;
+        float speed = Mathf.Max(1f, charactersPerSecond);
+
+        while (visibleCount < totalCharacters)
+        {
+            visibleCount += Time.unscaledDeltaTime * speed;
+            int currentVisible = Mathf.Min(totalCharacters, Mathf.FloorToInt(visibleCount));
+            bodyText.maxVisibleCharacters = currentVisible;
+
+            if (currentVisible > 0 && currentVisible - lastSoundCharIndex >= playEveryNCharacters)
+            {
+                char currentChar = bodyText.textInfo.characterInfo[currentVisible - 1].character;
+                if (!char.IsWhiteSpace(currentChar))
+                {
+                    PlayTypingBlip();
+                    lastSoundCharIndex = currentVisible;
+                }
+            }
+
+            yield return null;
+        }
+
+        bodyText.maxVisibleCharacters = totalCharacters;
+        isTyping = false;
+        typingCoroutine = null;
+    }
+
+    private void PlayTypingBlip()
+    {
+        if (typingAudioSource == null || typingSoundClip == null) return;
+
+        typingAudioSource.pitch = Random.Range(pitchRange.x, pitchRange.y);
+        typingAudioSource.PlayOneShot(typingSoundClip, typingVolume);
+    }
+
+    private void CompleteCurrentLine()
+    {
+        StopTyping();
+        if (bodyText != null)
+        {
+            bodyText.ForceMeshUpdate();
+            bodyText.maxVisibleCharacters = bodyText.textInfo.characterCount;
+        }
+    }
+
+    private void StopTyping()
+    {
+        if (typingCoroutine != null)
+        {
+            StopCoroutine(typingCoroutine);
+            typingCoroutine = null;
+        }
+        isTyping = false;
+    }
+
+    private void SetRainState(bool visualsActive, bool audioActive)
+    {
+        if (rainEffectObject != null)
+        {
+            rainEffectObject.SetActive(visualsActive);
+            foreach (ParticleSystem ps in rainEffectObject.GetComponentsInChildren<ParticleSystem>(true))
+            {
+                if (visualsActive && !ps.isPlaying) ps.Play();
+                else if (!visualsActive && ps.isPlaying) ps.Stop();
+            }
+        }
+
+        if (rainAudioSource != null)
+        {
+            rainAudioSource.volume = rainVolume;
+            if (audioActive && !rainAudioSource.isPlaying && rainAudioSource.clip != null)
+            {
+                rainAudioSource.Play();
+            }
+            else if (!audioActive && rainAudioSource.isPlaying)
+            {
+                rainAudioSource.Stop();
+            }
         }
     }
 
@@ -236,11 +389,13 @@ public class StorySequenceController : MonoBehaviour
         {
             isItemHuntActive = true;
             itemsCollected = 0;
+            SetRainState(playRainDuringItemHunt, playRainDuringItemHunt);
             SetAllCharactersControl(true, true);
             SetHorizontalCameraFollow(true);
         }
         else
         {
+            SetRainState(false, false);
             SetHorizontalCameraFollow(false);
             if (SceneTransitionManager.Instance != null)
             {
@@ -284,7 +439,6 @@ public class StorySequenceController : MonoBehaviour
         ApplyCharacterControl(playerObject, canMove, allowIdleAnimator);
         foreach (GameObject npc in npcObjects)
         {
-            // NPCs never get player movement scripts enabled, only their Animator toggles
             ApplyCharacterControl(npc, false, allowIdleAnimator);
         }
     }

@@ -2309,20 +2309,33 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StorySequenceController
   introVideoPanel: {fileID: 0}
+  rainEffectObject: {fileID: 1401946933}
+  rainSoundClip: {fileID: 8300000, guid: cc94b41cd78b34458af57a2aac2a317e, type: 3}
+  rainVolume: 0.5
+  playRainDuringItemHunt: 1
+  rainAudioSource: {fileID: 1401946934}
   mainCamera: {fileID: 993644470}
   dialoguePanel: {fileID: 1102184500}
   speakerText: {fileID: 505338093}
   bodyText: {fileID: 109741875}
+  charactersPerSecond: 45
+  typingAudioSource: {fileID: 0}
+  typingSoundClip: {fileID: 8300000, guid: 1cc175dd8b35549ef97352c4b29bc608, type: 3}
+  typingVolume: 0.6
+  playEveryNCharacters: 2
+  pitchRange: {x: 0.95, y: 1.05}
   playerObject: {fileID: 2003422652}
   npcObjects:
   - {fileID: 1225850042}
   beforeItemsSteps:
   - stepLabel: CUT SCENE 0
+    enableRain: 0
     videoPanel: {fileID: 0}
     cutscene: {fileID: 2112371203}
     cameraAnchor: {fileID: 0}
     dialogueLines: []
   - stepLabel: 'CUT SCENE 1 '
+    enableRain: 1
     videoPanel: {fileID: 0}
     cutscene: {fileID: 973243514}
     cameraAnchor: {fileID: 659440768}
@@ -2336,6 +2349,7 @@ MonoBehaviour:
     - speaker: ELY
       text: Sige po ma. Ang layo pa ng evacuation center, aabutan ba namin? Sana nga.
   - stepLabel: CUT SCENE 2
+    enableRain: 1
     videoPanel: {fileID: 0}
     cutscene: {fileID: 1713737570}
     cameraAnchor: {fileID: 659440768}
@@ -2353,6 +2367,7 @@ MonoBehaviour:
     - speaker: 
       text: Ely however, blames the government, and not without good reason. They cut down the forest, their natural barrier from the flooding, and without it, the destruction followed.
   - stepLabel: CUT SCENE 3
+    enableRain: 1
     videoPanel: {fileID: 0}
     cutscene: {fileID: 420347768}
     cameraAnchor: {fileID: 659440768}
@@ -2370,6 +2385,7 @@ MonoBehaviour:
   itemsRequired: 2
   afterItemsSteps:
   - stepLabel: Cut Scene 4
+    enableRain: 1
     videoPanel: {fileID: 0}
     cutscene: {fileID: 667371658}
     cameraAnchor: {fileID: 1970289073}
@@ -9303,6 +9319,135 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!1 &1401946933
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1401946935}
+  - component: {fileID: 1401946934}
+  m_Layer: 0
+  m_Name: indoorRain
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!82 &1401946934
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1401946933}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: cc94b41cd78b34458af57a2aac2a317e, type: 3}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!4 &1401946935
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1401946933}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -5.35178, y: -1.62274, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1440827838
 GameObject:
   m_ObjectHideFlags: 0
@@ -12356,3 +12501,4 @@ SceneRoots:
   - {fileID: 2109689204}
   - {fileID: 219688591}
   - {fileID: 2028007511}
+  - {fileID: 1401946935}

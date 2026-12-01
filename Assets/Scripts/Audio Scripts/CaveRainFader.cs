@@ -6,6 +6,7 @@ public class CaveRainFader : MonoBehaviour
     [SerializeField] private Transform player;
     [SerializeField] private AudioSource outdoorRainAudio;
     [SerializeField] private AudioSource indoorCaveRainAudio;
+    [SerializeField] private AudioSource caveDripAudio; // Looping cave interior / water drops AudioSource
     [SerializeField] private AudioLowPassFilter lowPassFilter;
 
     [Header("1st-Floor Entrance Markers")]
@@ -18,11 +19,25 @@ public class CaveRainFader : MonoBehaviour
     [Header("Volume Settings")]
     [SerializeField, Range(0f, 1f)] private float maxOutdoorVolume = 0.5f;
     [SerializeField, Range(0f, 1f)] private float maxIndoorVolume = 0.35f;
+    [SerializeField, Range(0f, 1f)] private float maxCaveDripVolume = 0.45f;
     [SerializeField] private float fadeSpeed = 3f;
 
     [Header("Muffle Settings")]
     [SerializeField] private float outdoorCutoff = 22000f;
     [SerializeField] private float caveCutoff = 900f;
+
+    private void Start()
+    {
+        if (caveDripAudio != null)
+        {
+            caveDripAudio.volume = 0f;
+            caveDripAudio.loop = true;
+            if (!caveDripAudio.isPlaying)
+            {
+                caveDripAudio.Play();
+            }
+        }
+    }
 
     private void Update()
     {
@@ -35,7 +50,7 @@ public class CaveRainFader : MonoBehaviour
             player.position.x
         );
 
-        // If the player is inside the cave X-zone AND climbed above the 1st-floor ceiling, force silence (1.0)
+        // If the player is inside the cave X-zone AND climbed above the 1st-floor ceiling, force deep-cave state (1.0)
         bool isInsideCaveX = player.position.x > caveEntrancePoint.position.x;
         bool isAboveFirstFloor = secondFloorCutoffPoint != null && player.position.y > secondFloorCutoffPoint.position.y;
 
@@ -46,6 +61,8 @@ public class CaveRainFader : MonoBehaviour
 
         float targetOutdoor = Mathf.Lerp(maxOutdoorVolume, 0f, depthProgress);
         float targetIndoor = Mathf.Lerp(maxIndoorVolume, 0f, Mathf.InverseLerp(0f, 0.6f, depthProgress));
+        // Fades IN starting around 30% past the entrance so drips aren't heard outside
+        float targetCaveDrip = Mathf.Lerp(0f, maxCaveDripVolume, Mathf.InverseLerp(0.3f, 1f, depthProgress));
         float targetCutoff = Mathf.Lerp(outdoorCutoff, caveCutoff, depthProgress);
 
         if (outdoorRainAudio != null)
@@ -53,6 +70,9 @@ public class CaveRainFader : MonoBehaviour
 
         if (indoorCaveRainAudio != null)
             indoorCaveRainAudio.volume = Mathf.MoveTowards(indoorCaveRainAudio.volume, targetIndoor, fadeSpeed * Time.deltaTime);
+
+        if (caveDripAudio != null)
+            caveDripAudio.volume = Mathf.MoveTowards(caveDripAudio.volume, targetCaveDrip, fadeSpeed * Time.deltaTime);
 
         if (lowPassFilter != null)
             lowPassFilter.cutoffFrequency = Mathf.MoveTowards(lowPassFilter.cutoffFrequency, targetCutoff, 15000f * Time.deltaTime);

@@ -16,6 +16,14 @@ public class NoticeBoardInteract : MonoBehaviour
     public float interactRadius = 2.5f;
     public Transform playerTransform;    // Drag your root PLAYER object here!
 
+    [Header("Sound Effects")]
+    [Tooltip("Drag your open note/paper sound clip directly here")]
+    public AudioClip openSoundClip;
+    [Tooltip("Drag your close note/paper sound clip directly here")]
+    public AudioClip closeSoundClip;
+    [Range(0f, 1f)] public float soundVolume = 0.8f;
+    public AudioSource uiAudioSource;
+
     [Header("Popup Animation Settings")]
     public float openDuration = 0.25f;
     public float closeDuration = 0.18f;
@@ -44,6 +52,18 @@ public class NoticeBoardInteract : MonoBehaviour
 
     void Start()
     {
+        if (uiAudioSource == null)
+        {
+            uiAudioSource = GetComponent<AudioSource>();
+            if (uiAudioSource == null)
+            {
+                uiAudioSource = gameObject.AddComponent<AudioSource>();
+            }
+        }
+        uiAudioSource.playOnAwake = false;
+        uiAudioSource.spatialBlend = 0f;
+        uiAudioSource.ignoreListenerPause = true;
+
         if (playerTransform == null)
         {
             GameObject namedPlayer = GameObject.Find("PLAYER");
@@ -177,10 +197,19 @@ public class NoticeBoardInteract : MonoBehaviour
             targetOrthoSize = normalOrthoSize;
     }
 
+    private void PlaySound(AudioClip clip)
+    {
+        if (uiAudioSource != null && clip != null)
+        {
+            uiAudioSource.PlayOneShot(clip, soundVolume);
+        }
+    }
+
     public void OpenNote()
     {
         isReading = true;
         UpdateTargetZoom();
+        PlaySound(openSoundClip);
 
         if (inspectPromptAnim != null) inspectPromptAnim.HidePrompt();
         else if (interactPrompt != null) interactPrompt.SetActive(false);
@@ -195,6 +224,7 @@ public class NoticeBoardInteract : MonoBehaviour
     {
         isReading = false;
         UpdateTargetZoom();
+        PlaySound(closeSoundClip);
         Time.timeScale = 1f;
 
         if (animCoroutine != null) StopCoroutine(animCoroutine);

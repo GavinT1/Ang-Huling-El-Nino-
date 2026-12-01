@@ -8,6 +8,11 @@ public class GoalJarPickup : MonoBehaviour
     public bool alsoRefillHydration = false; // Keep false so it stays strictly a goal item
     public float hydrationRefillPercent = 15f;
 
+    [Header("Audio Feedback")]
+    [Tooltip("Drag your jar pickup sound clip directly here")]
+    public AudioClip pickupSoundClip;
+    [Range(0f, 1f)] public float pickupVolume = 0.85f;
+
     private Vector3 startPos;
     private bool collected = false;
 
@@ -32,6 +37,8 @@ public class GoalJarPickup : MonoBehaviour
         if (collected || !other.CompareTag("Player")) return;
         collected = true;
 
+        PlayPickupSound();
+
         if (JarGoalManager.Instance != null)
         {
             JarGoalManager.Instance.AddJar();
@@ -55,5 +62,22 @@ public class GoalJarPickup : MonoBehaviour
         }
 
         Destroy(gameObject);
+    }
+
+    private void PlayPickupSound()
+    {
+        if (pickupSoundClip == null) return;
+
+        // Spawns a temporary 2D AudioSource so the sound finishes playing even after the jar is destroyed
+        GameObject audioObj = new GameObject("JarPickupSFX");
+        audioObj.transform.position = transform.position;
+
+        AudioSource source = audioObj.AddComponent<AudioSource>();
+        source.clip = pickupSoundClip;
+        source.volume = pickupVolume;
+        source.spatialBlend = 0f; // 2D sound so camera Z-depth never makes it quiet
+        source.Play();
+
+        Destroy(audioObj, pickupSoundClip.length + 0.1f);
     }
 }

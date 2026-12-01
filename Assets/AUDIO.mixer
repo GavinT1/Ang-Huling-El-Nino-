@@ -36,11 +36,11 @@ AudioMixerController:
   m_UpdateMode: 0
   m_ExposedParameters:
   - guid: 343d8dbe52d4847cb8a6cb6e2a6db7e5
-    name: MyExposedParam
+    name: MASTER VOLUME
   - guid: 145f5a1ab00c847dabcd2639a7148453
-    name: MyExposedParam 2
+    name: SFX
   - guid: ad637e2f803404c4e806e37dea95c3fc
-    name: MyExposedParam 1
+    name: RAIN/CAVE SFX
   m_AudioMixerGroupViews:
   - guids:
     - de0982a299f7441cbaec7cf1a93e12b7
@@ -94,7 +94,7 @@ AudioMixerSnapshotController:
   m_AudioMixer: {fileID: 24100000}
   m_SnapshotID: e6cbfa3b7f5064109bf1d25c322f2eb3
   m_FloatValues:
-    145f5a1ab00c847dabcd2639a7148453: 6
+    145f5a1ab00c847dabcd2639a7148453: 12
     ad637e2f803404c4e806e37dea95c3fc: 14.6
   m_TransitionOverrides: {}
 --- !u!244 &4043387030027364255
@@ -117,7 +117,7 @@ AudioMixerGroupController:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: UI_Interact
+  m_Name: RAIN/CAVE SFX
   m_AudioMixer: {fileID: 24100000}
   m_GroupID: c284b69f202ad49ca83436ef04704f66
   m_Children: []

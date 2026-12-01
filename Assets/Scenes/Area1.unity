@@ -435,6 +435,7 @@ MonoBehaviour:
   alsoRefillHydration: 0
   hydrationRefillPercent: 15
   pickupSoundClip: {fileID: 8300000, guid: 21da999c93ffa4f0bb7e736f7516da71, type: 3}
+  sfxMixerGroup: {fileID: -6254287985851146705, guid: df11f2192c8774978b1224b3edb69b23, type: 2}
   pickupVolume: 0.828
 --- !u!61 &10065847
 BoxCollider2D:
@@ -1595,6 +1596,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NormalWaterHazard
   waterDeathClip: {fileID: 8300000, guid: 392c1feec9cb14575b29edc6aee0d3ae, type: 3}
+  sfxMixerGroup: {fileID: -6254287985851146705, guid: df11f2192c8774978b1224b3edb69b23, type: 2}
   deathVolume: 0.787
 --- !u!114 &130711153
 MonoBehaviour:
@@ -2814,6 +2816,7 @@ MonoBehaviour:
   alsoRefillHydration: 0
   hydrationRefillPercent: 15
   pickupSoundClip: {fileID: 8300000, guid: 21da999c93ffa4f0bb7e736f7516da71, type: 3}
+  sfxMixerGroup: {fileID: -6254287985851146705, guid: df11f2192c8774978b1224b3edb69b23, type: 2}
   pickupVolume: 0.828
 --- !u!61 &171497867
 BoxCollider2D:
@@ -10268,6 +10271,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NormalWaterHazard
   waterDeathClip: {fileID: 0}
+  sfxMixerGroup: {fileID: 0}
   deathVolume: 0.9
 --- !u!50 &274861125
 Rigidbody2D:
@@ -14486,6 +14490,7 @@ MonoBehaviour:
   alsoRefillHydration: 0
   hydrationRefillPercent: 15
   pickupSoundClip: {fileID: 8300000, guid: 21da999c93ffa4f0bb7e736f7516da71, type: 3}
+  sfxMixerGroup: {fileID: -6254287985851146705, guid: df11f2192c8774978b1224b3edb69b23, type: 2}
   pickupVolume: 0.828
 --- !u!61 &335254010
 BoxCollider2D:
@@ -16479,6 +16484,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NormalWaterHazard
   waterDeathClip: {fileID: 8300000, guid: 392c1feec9cb14575b29edc6aee0d3ae, type: 3}
+  sfxMixerGroup: {fileID: -6254287985851146705, guid: df11f2192c8774978b1224b3edb69b23, type: 2}
   deathVolume: 0.787
 --- !u!1 &440564898
 GameObject:
@@ -18161,6 +18167,7 @@ MonoBehaviour:
   alsoRefillHydration: 0
   hydrationRefillPercent: 15
   pickupSoundClip: {fileID: 8300000, guid: 21da999c93ffa4f0bb7e736f7516da71, type: 3}
+  sfxMixerGroup: {fileID: -6254287985851146705, guid: df11f2192c8774978b1224b3edb69b23, type: 2}
   pickupVolume: 0.828
 --- !u!61 &533063792
 BoxCollider2D:
@@ -50246,6 +50253,7 @@ MonoBehaviour:
   alsoRefillHydration: 0
   hydrationRefillPercent: 15
   pickupSoundClip: {fileID: 8300000, guid: 21da999c93ffa4f0bb7e736f7516da71, type: 3}
+  sfxMixerGroup: {fileID: -6254287985851146705, guid: df11f2192c8774978b1224b3edb69b23, type: 2}
   pickupVolume: 0.828
 --- !u!114 &831239798
 MonoBehaviour:
@@ -71445,6 +71453,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NormalWaterHazard
   waterDeathClip: {fileID: 8300000, guid: 392c1feec9cb14575b29edc6aee0d3ae, type: 3}
+  sfxMixerGroup: {fileID: -6254287985851146705, guid: df11f2192c8774978b1224b3edb69b23, type: 2}
   deathVolume: 0.787
 --- !u!1 &961935099
 GameObject:
@@ -75050,6 +75059,7 @@ MonoBehaviour:
   alsoRefillHydration: 0
   hydrationRefillPercent: 15
   pickupSoundClip: {fileID: 8300000, guid: 21da999c93ffa4f0bb7e736f7516da71, type: 3}
+  sfxMixerGroup: {fileID: -6254287985851146705, guid: df11f2192c8774978b1224b3edb69b23, type: 2}
   pickupVolume: 0.828
 --- !u!61 &1063968073
 BoxCollider2D:
@@ -76070,6 +76080,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NormalWaterHazard
   waterDeathClip: {fileID: 0}
+  sfxMixerGroup: {fileID: 0}
   deathVolume: 0.9
 --- !u!50 &1092904201
 Rigidbody2D:
@@ -77523,6 +77534,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NormalWaterHazard
   waterDeathClip: {fileID: 0}
+  sfxMixerGroup: {fileID: 0}
   deathVolume: 0.9
 --- !u!1 &1160534918
 GameObject:
@@ -80956,6 +80968,7 @@ MonoBehaviour:
   alsoRefillHydration: 0
   hydrationRefillPercent: 15
   pickupSoundClip: {fileID: 8300000, guid: 21da999c93ffa4f0bb7e736f7516da71, type: 3}
+  sfxMixerGroup: {fileID: -6254287985851146705, guid: df11f2192c8774978b1224b3edb69b23, type: 2}
   pickupVolume: 0.828
 --- !u!61 &1188090580
 BoxCollider2D:
@@ -118932,6 +118945,7 @@ MonoBehaviour:
   alsoRefillHydration: 0
   hydrationRefillPercent: 15
   pickupSoundClip: {fileID: 8300000, guid: 21da999c93ffa4f0bb7e736f7516da71, type: 3}
+  sfxMixerGroup: {fileID: -6254287985851146705, guid: df11f2192c8774978b1224b3edb69b23, type: 2}
   pickupVolume: 0.828
 --- !u!61 &1409130246
 BoxCollider2D:
@@ -126865,6 +126879,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NormalWaterHazard
   waterDeathClip: {fileID: 0}
+  sfxMixerGroup: {fileID: 0}
   deathVolume: 0.9
 --- !u!50 &1541724359
 Rigidbody2D:
@@ -134306,6 +134321,7 @@ MonoBehaviour:
   alsoRefillHydration: 0
   hydrationRefillPercent: 15
   pickupSoundClip: {fileID: 8300000, guid: 21da999c93ffa4f0bb7e736f7516da71, type: 3}
+  sfxMixerGroup: {fileID: -6254287985851146705, guid: df11f2192c8774978b1224b3edb69b23, type: 2}
   pickupVolume: 0.828
 --- !u!61 &1809015091
 BoxCollider2D:
@@ -162361,6 +162377,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NormalWaterHazard
   waterDeathClip: {fileID: 8300000, guid: 392c1feec9cb14575b29edc6aee0d3ae, type: 3}
+  sfxMixerGroup: {fileID: -6254287985851146705, guid: df11f2192c8774978b1224b3edb69b23, type: 2}
   deathVolume: 0.787
 --- !u!114 &1879770695
 MonoBehaviour:
@@ -163117,6 +163134,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NormalWaterHazard
   waterDeathClip: {fileID: 8300000, guid: 392c1feec9cb14575b29edc6aee0d3ae, type: 3}
+  sfxMixerGroup: {fileID: -6254287985851146705, guid: df11f2192c8774978b1224b3edb69b23, type: 2}
   deathVolume: 0.787
 --- !u!114 &1896251548
 MonoBehaviour:
@@ -163301,6 +163319,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NormalWaterHazard
   waterDeathClip: {fileID: 0}
+  sfxMixerGroup: {fileID: 0}
   deathVolume: 0.9
 --- !u!50 &1899750049
 Rigidbody2D:
@@ -196301,6 +196320,7 @@ MonoBehaviour:
   alsoRefillHydration: 0
   hydrationRefillPercent: 15
   pickupSoundClip: {fileID: 8300000, guid: 21da999c93ffa4f0bb7e736f7516da71, type: 3}
+  sfxMixerGroup: {fileID: -6254287985851146705, guid: df11f2192c8774978b1224b3edb69b23, type: 2}
   pickupVolume: 0.828
 --- !u!61 &2048058145
 BoxCollider2D:
@@ -203603,6 +203623,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: 3723617058447112684, guid: 5cadaf373b3dd45f8a2f44600b7ee1c1, type: 3}
+      propertyPath: OutputAudioMixerGroup
+      value: 
+      objectReference: {fileID: -6254287985851146705, guid: df11f2192c8774978b1224b3edb69b23, type: 2}
     - target: {fileID: 4621374196053315365, guid: 5cadaf373b3dd45f8a2f44600b7ee1c1, type: 3}
       propertyPath: m_LocalPosition.x
       value: -25.2

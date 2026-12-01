@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.Audio;
 
 public class GoalJarPickup : MonoBehaviour
 {
@@ -11,6 +12,8 @@ public class GoalJarPickup : MonoBehaviour
     [Header("Audio Feedback")]
     [Tooltip("Drag your jar pickup sound clip directly here")]
     public AudioClip pickupSoundClip;
+    [Tooltip("Drag your SFX AudioMixerGroup from MainMixer here")]
+    public AudioMixerGroup sfxMixerGroup;
     [Range(0f, 1f)] public float pickupVolume = 0.85f;
 
     private Vector3 startPos;
@@ -74,6 +77,7 @@ public class GoalJarPickup : MonoBehaviour
 
         AudioSource source = audioObj.AddComponent<AudioSource>();
         source.clip = pickupSoundClip;
+        source.outputAudioMixerGroup = sfxMixerGroup;
         source.volume = pickupVolume;
         source.spatialBlend = 0f; // 2D sound so camera Z-depth never makes it quiet
         source.Play();

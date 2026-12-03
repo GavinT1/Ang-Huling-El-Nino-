@@ -113,6 +113,9 @@ TagManager:
   - name: OverWalls
     uniqueID: 647672087
     locked: 0
+  - name: Roof
+    uniqueID: 493471663
+    locked: 0
   m_RenderingLayers:
   - Default
   m_MigratedRenderPipelines: []

@@ -226,6 +226,7 @@ GameObject:
   - component: {fileID: 9503583}
   - component: {fileID: 9503582}
   - component: {fileID: 9503581}
+  - component: {fileID: 9503587}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (40)
   m_TagString: Untagged
@@ -555,6 +556,22 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!114 &9503587
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9503579}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &9838398
 GameObject:
   m_ObjectHideFlags: 0
@@ -709,6 +726,7 @@ GameObject:
   - component: {fileID: 10453606}
   - component: {fileID: 10453605}
   - component: {fileID: 10453604}
+  - component: {fileID: 10453608}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (6)
   m_TagString: Untagged
@@ -1038,6 +1056,22 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &10453608
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 10453600}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &12844822
 GameObject:
   m_ObjectHideFlags: 0
@@ -3857,6 +3891,7 @@ GameObject:
   - component: {fileID: 50747695}
   - component: {fileID: 50747694}
   - component: {fileID: 50747693}
+  - component: {fileID: 50747697}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (19)
   m_TagString: Untagged
@@ -4182,6 +4217,22 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &50747697
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 50747689}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &55632179
 GameObject:
   m_ObjectHideFlags: 0
@@ -4763,6 +4814,7 @@ GameObject:
   - component: {fileID: 65326911}
   - component: {fileID: 65326910}
   - component: {fileID: 65326909}
+  - component: {fileID: 65326913}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (4)
   m_TagString: Untagged
@@ -5108,6 +5160,22 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &65326913
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 65326905}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &75093308
 GameObject:
   m_ObjectHideFlags: 0
@@ -6091,334 +6159,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
---- !u!1 &101541736
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 101541737}
-  - component: {fileID: 101541743}
-  - component: {fileID: 101541742}
-  - component: {fileID: 101541741}
-  - component: {fileID: 101541740}
-  - component: {fileID: 101541739}
-  - component: {fileID: 101541738}
-  m_Layer: 3
-  m_Name: A2_Vertical Obstacle (39)
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &101541737
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 101541736}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 6.49, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1441694099}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!251 &101541738
-PlatformEffector2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 101541736}
-  m_Enabled: 1
-  m_UseColliderMask: 1
-  m_ColliderMask:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_RotationalOffset: 0
-  m_UseOneWay: 1
-  m_UseOneWayGrouping: 1
-  m_SurfaceArc: 140
-  m_UseSideFriction: 0
-  m_UseSideBounce: 0
-  m_SideArc: 1
---- !u!66 &101541739
-CompositeCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 101541736}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 0
-  m_UsedByEffector: 1
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_GeometryType: 0
-  m_GenerationType: 0
-  m_EdgeRadius: 0
-  m_ColliderPaths:
-  - m_Collider: {fileID: 101541740}
-    m_ColliderPaths:
-    - - X: 1430000000
-        Y: 490000000
-      - X: 1410000000
-        Y: 490000000
-      - X: 1410000000
-        Y: 480000000
-      - X: 1430000000
-        Y: 480000000
-  m_CompositePaths:
-    m_Paths:
-    - - {x: 142.99997, y: 48}
-      - {x: 142.99997, y: 49}
-      - {x: 141, y: 48.999973}
-      - {x: 141.00003, y: 48}
-  m_VertexDistance: 0.0005
-  m_OffsetDistance: 0.00005
-  m_UseDelaunayMesh: 0
-  m_CompositeGameObject: {fileID: 101541736}
---- !u!19719996 &101541740
-TilemapCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 101541736}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 0
-  m_UsedByEffector: 0
-  m_CompositeOperation: 1
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_MaximumTileChangeCount: 1000
-  m_ExtrusionFactor: 0
-  m_UseDelaunayMesh: 0
---- !u!50 &101541741
-Rigidbody2D:
-  serializedVersion: 5
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 101541736}
-  m_BodyType: 2
-  m_Simulated: 1
-  m_UseFullKinematicContacts: 0
-  m_UseAutoMass: 0
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_GravityScale: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_Interpolate: 0
-  m_SleepingMode: 1
-  m_CollisionDetection: 0
-  m_Constraints: 0
---- !u!483693784 &101541742
-TilemapRenderer:
-  serializedVersion: 2
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 101541736}
-  m_Enabled: 1
-  m_CastShadows: 0
-  m_ReceiveShadows: 0
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 0
-  m_ReflectionProbeUsage: 0
-  m_RayTracingMode: 0
-  m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
-  m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 0
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: -1586474775
-  m_SortingLayer: 19
-  m_SortingOrder: 0
-  m_MaskInteraction: 0
-  m_ChunkSize: {x: 32, y: 32, z: 32}
-  m_ChunkCullingBounds: {x: 0, y: 0, z: 0}
-  m_MaxChunkCount: 32
-  m_MaxFrameAge: 64
-  m_SortOrder: 0
-  m_Mode: 0
-  m_DetectChunkCullingBounds: 0
---- !u!1839735485 &101541743
-Tilemap:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 101541736}
-  m_Enabled: 1
-  m_Tiles:
-  - first: {x: 141, y: 48, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 1
-      m_TileSpriteIndex: 1
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  - first: {x: 142, y: 48, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 0
-      m_TileSpriteIndex: 0
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  m_AnimatedTiles: {}
-  m_TileAssetArray:
-  - serializedVersion: 2
-    m_RefCount: 1
-    m_Data: {fileID: 11400000, guid: 55287867e7433ff468e4b23ab9856baa, type: 2}
-  - serializedVersion: 2
-    m_RefCount: 1
-    m_Data: {fileID: 11400000, guid: 56eeed14e11da764792367505efd35d6, type: 2}
-  m_TileSpriteArray:
-  - serializedVersion: 2
-    m_RefCount: 1
-    m_Data: {fileID: 955588907, guid: 43ccb5f2d136b2b44ae7f3e6a9f97231, type: 3}
-  - serializedVersion: 2
-    m_RefCount: 1
-    m_Data: {fileID: -174364125, guid: 43ccb5f2d136b2b44ae7f3e6a9f97231, type: 3}
-  m_TileMatrixArray:
-  - serializedVersion: 2
-    m_RefCount: 2
-    m_Data:
-      e00: 1
-      e01: 0
-      e02: 0
-      e03: 0
-      e10: 0
-      e11: 1
-      e12: 0
-      e13: 0
-      e20: 0
-      e21: 0
-      e22: 1
-      e23: 0
-      e30: 0
-      e31: 0
-      e32: 0
-      e33: 1
-  m_TileColorArray:
-  - serializedVersion: 2
-    m_RefCount: 2
-    m_Data: {r: 1, g: 1, b: 1, a: 1}
-  m_TileObjectToInstantiateArray: []
-  m_AnimationFrameRate: 1
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Origin: {x: 0, y: 0, z: 0}
-  m_Size: {x: 146, y: 51, z: 1}
-  m_TileAnchor: {x: 0.5, y: 0.5, z: 0}
-  m_TileOrientation: 0
-  m_TileOrientationMatrix:
-    e00: 1
-    e01: 0
-    e02: 0
-    e03: 0
-    e10: 0
-    e11: 1
-    e12: 0
-    e13: 0
-    e20: 0
-    e21: 0
-    e22: 1
-    e23: 0
-    e30: 0
-    e31: 0
-    e32: 0
-    e33: 1
 --- !u!1 &108290648
 GameObject:
   m_ObjectHideFlags: 0
@@ -7066,6 +6806,7 @@ GameObject:
   - component: {fileID: 119692589}
   - component: {fileID: 119692588}
   - component: {fileID: 119692587}
+  - component: {fileID: 119692593}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (45)
   m_TagString: Untagged
@@ -7401,6 +7142,22 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!114 &119692593
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 119692585}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &120109217
 GameObject:
   m_ObjectHideFlags: 0
@@ -10332,6 +10089,7 @@ GameObject:
   - component: {fileID: 140993593}
   - component: {fileID: 140993592}
   - component: {fileID: 140993591}
+  - component: {fileID: 140993597}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (59)
   m_TagString: Untagged
@@ -10667,6 +10425,22 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!114 &140993597
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 140993589}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &150900312
 GameObject:
   m_ObjectHideFlags: 0
@@ -13117,6 +12891,7 @@ GameObject:
   - component: {fileID: 160813512}
   - component: {fileID: 160813511}
   - component: {fileID: 160813510}
+  - component: {fileID: 160813514}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (18)
   m_TagString: Untagged
@@ -13442,6 +13217,22 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &160813514
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 160813506}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &163950657
 GameObject:
   m_ObjectHideFlags: 0
@@ -16179,6 +15970,7 @@ GameObject:
   - component: {fileID: 176782352}
   - component: {fileID: 176782351}
   - component: {fileID: 176782350}
+  - component: {fileID: 176782354}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (17)
   m_TagString: Untagged
@@ -16514,6 +16306,22 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &176782354
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 176782346}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &180766833
 GameObject:
   m_ObjectHideFlags: 0
@@ -19483,6 +19291,7 @@ GameObject:
   - component: {fileID: 208269926}
   - component: {fileID: 208269925}
   - component: {fileID: 208269924}
+  - component: {fileID: 208269930}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (50)
   m_TagString: Untagged
@@ -19838,6 +19647,22 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!114 &208269930
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 208269922}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &211957554
 GameObject:
   m_ObjectHideFlags: 0
@@ -22340,6 +22165,7 @@ GameObject:
   - component: {fileID: 272431605}
   - component: {fileID: 272431604}
   - component: {fileID: 272431603}
+  - component: {fileID: 272431607}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (11)
   m_TagString: Untagged
@@ -22685,6 +22511,22 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &272431607
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 272431599}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &276907513
 GameObject:
   m_ObjectHideFlags: 0
@@ -23604,6 +23446,7 @@ GameObject:
   - component: {fileID: 301431381}
   - component: {fileID: 301431380}
   - component: {fileID: 301431379}
+  - component: {fileID: 301431385}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (44)
   m_TagString: Untagged
@@ -23939,6 +23782,22 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!114 &301431385
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 301431377}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &308836088
 GameObject:
   m_ObjectHideFlags: 0
@@ -32953,11 +32812,11 @@ PrefabInstance:
       objectReference: {fileID: -6254287985851146705, guid: df11f2192c8774978b1224b3edb69b23, type: 2}
     - target: {fileID: 4621374196053315365, guid: 5cadaf373b3dd45f8a2f44600b7ee1c1, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 123.14
+      value: 120.1
       objectReference: {fileID: 0}
     - target: {fileID: 4621374196053315365, guid: 5cadaf373b3dd45f8a2f44600b7ee1c1, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 20.05
+      value: 13.5
       objectReference: {fileID: 0}
     - target: {fileID: 4621374196053315365, guid: 5cadaf373b3dd45f8a2f44600b7ee1c1, type: 3}
       propertyPath: m_LocalPosition.z
@@ -33475,6 +33334,7 @@ GameObject:
   - component: {fileID: 352680765}
   - component: {fileID: 352680764}
   - component: {fileID: 352680763}
+  - component: {fileID: 352680769}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (36)
   m_TagString: Untagged
@@ -33820,6 +33680,22 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!114 &352680769
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 352680761}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &361764464
 GameObject:
   m_ObjectHideFlags: 0
@@ -36232,6 +36108,7 @@ GameObject:
   - component: {fileID: 383181752}
   - component: {fileID: 383181751}
   - component: {fileID: 383181750}
+  - component: {fileID: 383181754}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (30)
   m_TagString: Untagged
@@ -36607,6 +36484,22 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &383181754
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 383181746}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &388232831
 GameObject:
   m_ObjectHideFlags: 0
@@ -37884,6 +37777,7 @@ GameObject:
   - component: {fileID: 438650560}
   - component: {fileID: 438650559}
   - component: {fileID: 438650558}
+  - component: {fileID: 438650562}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (1)
   m_TagString: Untagged
@@ -38229,6 +38123,22 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &438650562
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 438650554}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &439144513
 GameObject:
   m_ObjectHideFlags: 0
@@ -38540,6 +38450,7 @@ GameObject:
   - component: {fileID: 450461056}
   - component: {fileID: 450461055}
   - component: {fileID: 450461054}
+  - component: {fileID: 450461060}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (62)
   m_TagString: Untagged
@@ -38630,24 +38541,12 @@ CompositeCollider2D:
         Y: 520000000
       - X: 1450000000
         Y: 520000000
-    - - X: 1490000000
-        Y: 510000000
-      - X: 1460000000
-        Y: 510000000
-      - X: 1460000000
-        Y: 500000000
-      - X: 1490000000
-        Y: 500000000
   m_CompositePaths:
     m_Paths:
     - - {x: 144.99997, y: 52}
       - {x: 144.99997, y: 53}
       - {x: 142, y: 52.999973}
       - {x: 142.00003, y: 52}
-    - - {x: 148.99997, y: 50}
-      - {x: 148.99997, y: 51}
-      - {x: 146, y: 50.999973}
-      - {x: 146.00003, y: 50}
   m_VertexDistance: 0.0005
   m_OffsetDistance: 0.00005
   m_UseDelaunayMesh: 0
@@ -38782,36 +38681,6 @@ Tilemap:
   m_GameObject: {fileID: 450461052}
   m_Enabled: 1
   m_Tiles:
-  - first: {x: 146, y: 50, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 1
-      m_TileSpriteIndex: 1
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  - first: {x: 147, y: 50, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 0
-      m_TileSpriteIndex: 0
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  - first: {x: 148, y: 50, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 3
-      m_TileSpriteIndex: 3
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
   - first: {x: 142, y: 52, z: 0}
     second:
       serializedVersion: 2
@@ -38845,33 +38714,33 @@ Tilemap:
   m_AnimatedTiles: {}
   m_TileAssetArray:
   - serializedVersion: 2
-    m_RefCount: 2
+    m_RefCount: 1
     m_Data: {fileID: 11400000, guid: 2ce0588338f484a4d9f4954ee276a413, type: 2}
   - serializedVersion: 2
-    m_RefCount: 2
+    m_RefCount: 1
     m_Data: {fileID: 11400000, guid: 56eeed14e11da764792367505efd35d6, type: 2}
   - serializedVersion: 2
     m_RefCount: 0
     m_Data: {fileID: 11400000, guid: 4a3af4f5af5d9f84494e7e2417ac39b6, type: 2}
   - serializedVersion: 2
-    m_RefCount: 2
+    m_RefCount: 1
     m_Data: {fileID: 11400000, guid: 55287867e7433ff468e4b23ab9856baa, type: 2}
   m_TileSpriteArray:
   - serializedVersion: 2
-    m_RefCount: 2
+    m_RefCount: 1
     m_Data: {fileID: 219608234, guid: 43ccb5f2d136b2b44ae7f3e6a9f97231, type: 3}
   - serializedVersion: 2
-    m_RefCount: 2
+    m_RefCount: 1
     m_Data: {fileID: -174364125, guid: 43ccb5f2d136b2b44ae7f3e6a9f97231, type: 3}
   - serializedVersion: 2
     m_RefCount: 0
     m_Data: {fileID: 399947437, guid: 43ccb5f2d136b2b44ae7f3e6a9f97231, type: 3}
   - serializedVersion: 2
-    m_RefCount: 2
+    m_RefCount: 1
     m_Data: {fileID: 955588907, guid: 43ccb5f2d136b2b44ae7f3e6a9f97231, type: 3}
   m_TileMatrixArray:
   - serializedVersion: 2
-    m_RefCount: 6
+    m_RefCount: 3
     m_Data:
       e00: 1
       e01: 0
@@ -38891,7 +38760,7 @@ Tilemap:
       e33: 1
   m_TileColorArray:
   - serializedVersion: 2
-    m_RefCount: 6
+    m_RefCount: 3
     m_Data: {r: 1, g: 1, b: 1, a: 1}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
@@ -38917,6 +38786,22 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!114 &450461060
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 450461052}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &453189929
 GameObject:
   m_ObjectHideFlags: 0
@@ -43392,6 +43277,7 @@ GameObject:
   - component: {fileID: 576458826}
   - component: {fileID: 576458825}
   - component: {fileID: 576458824}
+  - component: {fileID: 576458830}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (58)
   m_TagString: Untagged
@@ -43737,6 +43623,22 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!114 &576458830
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 576458822}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &578319941
 GameObject:
   m_ObjectHideFlags: 0
@@ -49702,6 +49604,7 @@ GameObject:
   - component: {fileID: 601095326}
   - component: {fileID: 601095325}
   - component: {fileID: 601095324}
+  - component: {fileID: 601095328}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (3)
   m_TagString: Untagged
@@ -50057,6 +49960,22 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &601095328
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 601095320}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &616898634
 GameObject:
   m_ObjectHideFlags: 0
@@ -51560,6 +51479,7 @@ GameObject:
   - component: {fileID: 661712127}
   - component: {fileID: 661712126}
   - component: {fileID: 661712125}
+  - component: {fileID: 661712129}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (7)
   m_TagString: Untagged
@@ -51895,6 +51815,22 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &661712129
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 661712121}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &666259426
 GameObject:
   m_ObjectHideFlags: 0
@@ -54260,6 +54196,7 @@ GameObject:
   - component: {fileID: 698777985}
   - component: {fileID: 698777984}
   - component: {fileID: 698777983}
+  - component: {fileID: 698777989}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (38)
   m_TagString: Untagged
@@ -54585,6 +54522,22 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!114 &698777989
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 698777981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &704015862
 GameObject:
   m_ObjectHideFlags: 0
@@ -54964,6 +54917,7 @@ GameObject:
   - component: {fileID: 718693799}
   - component: {fileID: 718693798}
   - component: {fileID: 718693797}
+  - component: {fileID: 718693803}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (54)
   m_TagString: Untagged
@@ -55289,6 +55243,22 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!114 &718693803
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 718693795}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &718892545
 GameObject:
   m_ObjectHideFlags: 0
@@ -55381,302 +55351,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
---- !u!1 &723484196
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 723484197}
-  - component: {fileID: 723484199}
-  - component: {fileID: 723484198}
-  - component: {fileID: 723484203}
-  - component: {fileID: 723484202}
-  - component: {fileID: 723484201}
-  - component: {fileID: 723484200}
-  m_Layer: 3
-  m_Name: A2_Vertical Obstacle (33)
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &723484197
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 723484196}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 6.49, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1441694099}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!483693784 &723484198
-TilemapRenderer:
-  serializedVersion: 2
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 723484196}
-  m_Enabled: 1
-  m_CastShadows: 0
-  m_ReceiveShadows: 0
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 0
-  m_ReflectionProbeUsage: 0
-  m_RayTracingMode: 0
-  m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
-  m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 0
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: -1586474775
-  m_SortingLayer: 19
-  m_SortingOrder: 0
-  m_MaskInteraction: 0
-  m_ChunkSize: {x: 32, y: 32, z: 32}
-  m_ChunkCullingBounds: {x: 0, y: 0, z: 0}
-  m_MaxChunkCount: 32
-  m_MaxFrameAge: 64
-  m_SortOrder: 0
-  m_Mode: 0
-  m_DetectChunkCullingBounds: 0
---- !u!1839735485 &723484199
-Tilemap:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 723484196}
-  m_Enabled: 1
-  m_Tiles: {}
-  m_AnimatedTiles: {}
-  m_TileAssetArray:
-  - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: 11400000, guid: 6627858216b175540ba8546f8022fc11, type: 2}
-  - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: 11400000, guid: 3e347a728d46a454983207fdbae21e0d, type: 2}
-  m_TileSpriteArray:
-  - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: 8800459703661235871, guid: 9f8b82b968d12be41b8d9d5433a3dc2f, type: 3}
-  - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: -1305689270764070467, guid: 9df5dbab02f35d04ab052865a192491d, type: 3}
-  m_TileMatrixArray:
-  - serializedVersion: 2
-    m_RefCount: 0
-    m_Data:
-      e00: 1
-      e01: 0
-      e02: 0
-      e03: 0
-      e10: 0
-      e11: 1
-      e12: 0
-      e13: 0
-      e20: 0
-      e21: 0
-      e22: 1
-      e23: 0
-      e30: 0
-      e31: 0
-      e32: 0
-      e33: 1
-  m_TileColorArray:
-  - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {r: 1, g: 1, b: 1, a: 1}
-  m_TileObjectToInstantiateArray: []
-  m_AnimationFrameRate: 1
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Origin: {x: 0, y: 0, z: 0}
-  m_Size: {x: 122, y: 12, z: 1}
-  m_TileAnchor: {x: 0.5, y: 0.5, z: 0}
-  m_TileOrientation: 0
-  m_TileOrientationMatrix:
-    e00: 1
-    e01: 0
-    e02: 0
-    e03: 0
-    e10: 0
-    e11: 1
-    e12: 0
-    e13: 0
-    e20: 0
-    e21: 0
-    e22: 1
-    e23: 0
-    e30: 0
-    e31: 0
-    e32: 0
-    e33: 1
---- !u!251 &723484200
-PlatformEffector2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 723484196}
-  m_Enabled: 1
-  m_UseColliderMask: 1
-  m_ColliderMask:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_RotationalOffset: 0
-  m_UseOneWay: 1
-  m_UseOneWayGrouping: 1
-  m_SurfaceArc: 140
-  m_UseSideFriction: 0
-  m_UseSideBounce: 0
-  m_SideArc: 1
---- !u!66 &723484201
-CompositeCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 723484196}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 0
-  m_UsedByEffector: 1
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_GeometryType: 0
-  m_GenerationType: 0
-  m_EdgeRadius: 0
-  m_ColliderPaths:
-  - m_Collider: {fileID: 723484202}
-    m_ColliderPaths: []
-  m_CompositePaths:
-    m_Paths: []
-  m_VertexDistance: 0.0005
-  m_OffsetDistance: 0.00005
-  m_UseDelaunayMesh: 0
-  m_CompositeGameObject: {fileID: 723484196}
---- !u!19719996 &723484202
-TilemapCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 723484196}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 0
-  m_UsedByEffector: 0
-  m_CompositeOperation: 1
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_MaximumTileChangeCount: 1000
-  m_ExtrusionFactor: 0
-  m_UseDelaunayMesh: 0
---- !u!50 &723484203
-Rigidbody2D:
-  serializedVersion: 5
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 723484196}
-  m_BodyType: 2
-  m_Simulated: 1
-  m_UseFullKinematicContacts: 0
-  m_UseAutoMass: 0
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_GravityScale: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_Interpolate: 0
-  m_SleepingMode: 1
-  m_CollisionDetection: 0
-  m_Constraints: 0
 --- !u!1 &724951055
 GameObject:
   m_ObjectHideFlags: 0
@@ -55692,6 +55366,7 @@ GameObject:
   - component: {fileID: 724951059}
   - component: {fileID: 724951058}
   - component: {fileID: 724951057}
+  - component: {fileID: 724951063}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (37)
   m_TagString: Untagged
@@ -56035,6 +55710,22 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!114 &724951063
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 724951055}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &727529900
 GameObject:
   m_ObjectHideFlags: 0
@@ -56932,6 +56623,7 @@ GameObject:
   - component: {fileID: 751172431}
   - component: {fileID: 751172430}
   - component: {fileID: 751172429}
+  - component: {fileID: 751172433}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (21)
   m_TagString: Untagged
@@ -57257,6 +56949,22 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &751172433
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 751172425}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &751184609
 GameObject:
   m_ObjectHideFlags: 0
@@ -64257,6 +63965,7 @@ GameObject:
   - component: {fileID: 876968001}
   - component: {fileID: 876968000}
   - component: {fileID: 876967999}
+  - component: {fileID: 876968003}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (25)
   m_TagString: Untagged
@@ -64602,6 +64311,22 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &876968003
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 876967995}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &885441841
 GameObject:
   m_ObjectHideFlags: 0
@@ -64871,302 +64596,6 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.66, y: 0.34}
   m_EdgeRadius: 0
---- !u!1 &895331576
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 895331577}
-  - component: {fileID: 895331579}
-  - component: {fileID: 895331578}
-  - component: {fileID: 895331583}
-  - component: {fileID: 895331582}
-  - component: {fileID: 895331581}
-  - component: {fileID: 895331580}
-  m_Layer: 3
-  m_Name: A2_Vertical Obstacle (28)
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &895331577
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 895331576}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1441694099}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!483693784 &895331578
-TilemapRenderer:
-  serializedVersion: 2
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 895331576}
-  m_Enabled: 1
-  m_CastShadows: 0
-  m_ReceiveShadows: 0
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 0
-  m_ReflectionProbeUsage: 0
-  m_RayTracingMode: 0
-  m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
-  m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 0
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: -1586474775
-  m_SortingLayer: 19
-  m_SortingOrder: 0
-  m_MaskInteraction: 0
-  m_ChunkSize: {x: 32, y: 32, z: 32}
-  m_ChunkCullingBounds: {x: 0, y: 0, z: 0}
-  m_MaxChunkCount: 32
-  m_MaxFrameAge: 64
-  m_SortOrder: 0
-  m_Mode: 0
-  m_DetectChunkCullingBounds: 0
---- !u!1839735485 &895331579
-Tilemap:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 895331576}
-  m_Enabled: 1
-  m_Tiles: {}
-  m_AnimatedTiles: {}
-  m_TileAssetArray:
-  - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: 11400000, guid: 6627858216b175540ba8546f8022fc11, type: 2}
-  - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: 11400000, guid: 3e347a728d46a454983207fdbae21e0d, type: 2}
-  m_TileSpriteArray:
-  - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: 8800459703661235871, guid: 9f8b82b968d12be41b8d9d5433a3dc2f, type: 3}
-  - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: -1305689270764070467, guid: 9df5dbab02f35d04ab052865a192491d, type: 3}
-  m_TileMatrixArray:
-  - serializedVersion: 2
-    m_RefCount: 0
-    m_Data:
-      e00: 1
-      e01: 0
-      e02: 0
-      e03: 0
-      e10: 0
-      e11: 1
-      e12: 0
-      e13: 0
-      e20: 0
-      e21: 0
-      e22: 1
-      e23: 0
-      e30: 0
-      e31: 0
-      e32: 0
-      e33: 1
-  m_TileColorArray:
-  - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {r: 1, g: 1, b: 1, a: 1}
-  m_TileObjectToInstantiateArray: []
-  m_AnimationFrameRate: 1
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Origin: {x: 0, y: 0, z: 0}
-  m_Size: {x: 122, y: 12, z: 1}
-  m_TileAnchor: {x: 0.5, y: 0.5, z: 0}
-  m_TileOrientation: 0
-  m_TileOrientationMatrix:
-    e00: 1
-    e01: 0
-    e02: 0
-    e03: 0
-    e10: 0
-    e11: 1
-    e12: 0
-    e13: 0
-    e20: 0
-    e21: 0
-    e22: 1
-    e23: 0
-    e30: 0
-    e31: 0
-    e32: 0
-    e33: 1
---- !u!251 &895331580
-PlatformEffector2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 895331576}
-  m_Enabled: 1
-  m_UseColliderMask: 1
-  m_ColliderMask:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_RotationalOffset: 0
-  m_UseOneWay: 1
-  m_UseOneWayGrouping: 1
-  m_SurfaceArc: 140
-  m_UseSideFriction: 0
-  m_UseSideBounce: 0
-  m_SideArc: 1
---- !u!66 &895331581
-CompositeCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 895331576}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 0
-  m_UsedByEffector: 1
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_GeometryType: 0
-  m_GenerationType: 0
-  m_EdgeRadius: 0
-  m_ColliderPaths:
-  - m_Collider: {fileID: 895331582}
-    m_ColliderPaths: []
-  m_CompositePaths:
-    m_Paths: []
-  m_VertexDistance: 0.0005
-  m_OffsetDistance: 0.00005
-  m_UseDelaunayMesh: 0
-  m_CompositeGameObject: {fileID: 895331576}
---- !u!19719996 &895331582
-TilemapCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 895331576}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 0
-  m_UsedByEffector: 0
-  m_CompositeOperation: 1
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_MaximumTileChangeCount: 1000
-  m_ExtrusionFactor: 0
-  m_UseDelaunayMesh: 0
---- !u!50 &895331583
-Rigidbody2D:
-  serializedVersion: 5
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 895331576}
-  m_BodyType: 2
-  m_Simulated: 1
-  m_UseFullKinematicContacts: 0
-  m_UseAutoMass: 0
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_GravityScale: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_Interpolate: 0
-  m_SleepingMode: 1
-  m_CollisionDetection: 0
-  m_Constraints: 0
 --- !u!1 &895458007
 GameObject:
   m_ObjectHideFlags: 0
@@ -65697,7 +65126,7 @@ Transform:
   m_GameObject: {fileID: 924016772}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 123.14, y: 20.05, z: -10}
+  m_LocalPosition: {x: 120.1, y: 13.5, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -65810,6 +65239,7 @@ GameObject:
   - component: {fileID: 927410767}
   - component: {fileID: 927410766}
   - component: {fileID: 927410765}
+  - component: {fileID: 927410769}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (16)
   m_TagString: Untagged
@@ -66155,6 +65585,22 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &927410769
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 927410761}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &930177120
 GameObject:
   m_ObjectHideFlags: 0
@@ -76449,6 +75895,7 @@ GameObject:
   - component: {fileID: 1027661520}
   - component: {fileID: 1027661519}
   - component: {fileID: 1027661518}
+  - component: {fileID: 1027661522}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (34)
   m_TagString: Untagged
@@ -76762,6 +76209,22 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &1027661522
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1027661514}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &1029017349
 GameObject:
   m_ObjectHideFlags: 0
@@ -78128,6 +77591,7 @@ GameObject:
   - component: {fileID: 1104009004}
   - component: {fileID: 1104009003}
   - component: {fileID: 1104009002}
+  - component: {fileID: 1104009006}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (5)
   m_TagString: Untagged
@@ -78463,6 +77927,22 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &1104009006
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1104008998}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &1112853858
 GameObject:
   m_ObjectHideFlags: 0
@@ -78658,6 +78138,7 @@ GameObject:
   - component: {fileID: 1113928495}
   - component: {fileID: 1113928494}
   - component: {fileID: 1113928493}
+  - component: {fileID: 1113928499}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (47)
   m_TagString: Untagged
@@ -78993,6 +78474,22 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!114 &1113928499
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1113928491}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &1114636155
 GameObject:
   m_ObjectHideFlags: 0
@@ -79509,6 +79006,7 @@ GameObject:
   - component: {fileID: 1129224724}
   - component: {fileID: 1129224723}
   - component: {fileID: 1129224722}
+  - component: {fileID: 1129224728}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (51)
   m_TagString: Untagged
@@ -79854,6 +79352,22 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!114 &1129224728
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1129224720}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &1132510609
 GameObject:
   m_ObjectHideFlags: 0
@@ -83900,6 +83414,7 @@ GameObject:
   - component: {fileID: 1178064278}
   - component: {fileID: 1178064277}
   - component: {fileID: 1178064276}
+  - component: {fileID: 1178064280}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (12)
   m_TagString: Untagged
@@ -84235,6 +83750,22 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &1178064280
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1178064272}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &1178387253
 GameObject:
   m_ObjectHideFlags: 0
@@ -85758,6 +85289,7 @@ GameObject:
   - component: {fileID: 1210891204}
   - component: {fileID: 1210891203}
   - component: {fileID: 1210891202}
+  - component: {fileID: 1210891206}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (13)
   m_TagString: Untagged
@@ -86103,6 +85635,22 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &1210891206
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1210891198}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &1211861206
 GameObject:
   m_ObjectHideFlags: 0
@@ -86257,6 +85805,7 @@ GameObject:
   - component: {fileID: 1214719329}
   - component: {fileID: 1214719328}
   - component: {fileID: 1214719327}
+  - component: {fileID: 1214719331}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (32)
   m_TagString: Untagged
@@ -86570,6 +86119,22 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &1214719331
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1214719323}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &1222047419
 GameObject:
   m_ObjectHideFlags: 0
@@ -87112,6 +86677,7 @@ GameObject:
   - component: {fileID: 1237491286}
   - component: {fileID: 1237491285}
   - component: {fileID: 1237491284}
+  - component: {fileID: 1237491288}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (29)
   m_TagString: Untagged
@@ -87441,6 +87007,22 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &1237491288
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1237491280}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &1263804478
 GameObject:
   m_ObjectHideFlags: 0
@@ -90528,6 +90110,7 @@ GameObject:
   - component: {fileID: 1306328181}
   - component: {fileID: 1306328180}
   - component: {fileID: 1306328179}
+  - component: {fileID: 1306328183}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (20)
   m_TagString: Untagged
@@ -90853,6 +90436,22 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &1306328183
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1306328175}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &1314635611
 GameObject:
   m_ObjectHideFlags: 0
@@ -91072,6 +90671,7 @@ GameObject:
   - component: {fileID: 1324454755}
   - component: {fileID: 1324454754}
   - component: {fileID: 1324454753}
+  - component: {fileID: 1324454757}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (8)
   m_TagString: Untagged
@@ -91407,6 +91007,22 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &1324454757
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1324454749}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1001 &1324988037
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -92489,6 +92105,7 @@ GameObject:
   - component: {fileID: 1344533522}
   - component: {fileID: 1344533521}
   - component: {fileID: 1344533520}
+  - component: {fileID: 1344533524}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (14)
   m_TagString: Untagged
@@ -92834,6 +92451,22 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &1344533524
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1344533516}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &1344952846
 GameObject:
   m_ObjectHideFlags: 0
@@ -99853,7 +99486,7 @@ Transform:
   m_GameObject: {fileID: 1399071453}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 123.14001, y: 20.05, z: -10}
+  m_LocalPosition: {x: 120.100006, y: 13.500001, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -99950,6 +99583,7 @@ GameObject:
   - component: {fileID: 1409431929}
   - component: {fileID: 1409431928}
   - component: {fileID: 1409431927}
+  - component: {fileID: 1409431933}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (41)
   m_TagString: Untagged
@@ -100295,6 +99929,22 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!114 &1409431933
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1409431925}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &1410452673
 GameObject:
   m_ObjectHideFlags: 0
@@ -100514,6 +100164,7 @@ GameObject:
   - component: {fileID: 1424504844}
   - component: {fileID: 1424504843}
   - component: {fileID: 1424504842}
+  - component: {fileID: 1424504848}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (46)
   m_TagString: Untagged
@@ -100849,6 +100500,22 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!114 &1424504848
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1424504840}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &1424578213
 GameObject:
   m_ObjectHideFlags: 0
@@ -103454,18 +103121,13 @@ Transform:
   - {fileID: 140993590}
   - {fileID: 1904384046}
   - {fileID: 1214719324}
-  - {fileID: 895331577}
-  - {fileID: 723484197}
   - {fileID: 1237491281}
   - {fileID: 1027661515}
-  - {fileID: 101541737}
   - {fileID: 698777982}
   - {fileID: 383181747}
   - {fileID: 1730748235}
   - {fileID: 9503580}
   - {fileID: 1409431926}
-  - {fileID: 1773466724}
-  - {fileID: 1456660068}
   - {fileID: 301431378}
   - {fileID: 1838693615}
   - {fileID: 450461053}
@@ -104047,346 +103709,6 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.66, y: 0.34}
   m_EdgeRadius: 0
---- !u!1 &1456660067
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1456660068}
-  - component: {fileID: 1456660074}
-  - component: {fileID: 1456660073}
-  - component: {fileID: 1456660072}
-  - component: {fileID: 1456660071}
-  - component: {fileID: 1456660070}
-  - component: {fileID: 1456660069}
-  m_Layer: 3
-  m_Name: A2_Vertical Obstacle (43)
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1456660068
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1456660067}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 6.49, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1441694099}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!251 &1456660069
-PlatformEffector2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1456660067}
-  m_Enabled: 1
-  m_UseColliderMask: 1
-  m_ColliderMask:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_RotationalOffset: 0
-  m_UseOneWay: 1
-  m_UseOneWayGrouping: 1
-  m_SurfaceArc: 140
-  m_UseSideFriction: 0
-  m_UseSideBounce: 0
-  m_SideArc: 1
---- !u!66 &1456660070
-CompositeCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1456660067}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 0
-  m_UsedByEffector: 1
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_GeometryType: 0
-  m_GenerationType: 0
-  m_EdgeRadius: 0
-  m_ColliderPaths:
-  - m_Collider: {fileID: 1456660071}
-    m_ColliderPaths:
-    - - X: 1480000000
-        Y: 510000000
-      - X: 1460000000
-        Y: 510000000
-      - X: 1460000000
-        Y: 500000000
-      - X: 1480000000
-        Y: 500000000
-  m_CompositePaths:
-    m_Paths:
-    - - {x: 147.99997, y: 50}
-      - {x: 147.99997, y: 51}
-      - {x: 146, y: 50.999973}
-      - {x: 146.00003, y: 50}
-  m_VertexDistance: 0.0005
-  m_OffsetDistance: 0.00005
-  m_UseDelaunayMesh: 0
-  m_CompositeGameObject: {fileID: 1456660067}
---- !u!19719996 &1456660071
-TilemapCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1456660067}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 0
-  m_UsedByEffector: 0
-  m_CompositeOperation: 1
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_MaximumTileChangeCount: 1000
-  m_ExtrusionFactor: 0
-  m_UseDelaunayMesh: 0
---- !u!50 &1456660072
-Rigidbody2D:
-  serializedVersion: 5
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1456660067}
-  m_BodyType: 2
-  m_Simulated: 1
-  m_UseFullKinematicContacts: 0
-  m_UseAutoMass: 0
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_GravityScale: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_Interpolate: 0
-  m_SleepingMode: 1
-  m_CollisionDetection: 0
-  m_Constraints: 0
---- !u!483693784 &1456660073
-TilemapRenderer:
-  serializedVersion: 2
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1456660067}
-  m_Enabled: 1
-  m_CastShadows: 0
-  m_ReceiveShadows: 0
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 0
-  m_ReflectionProbeUsage: 0
-  m_RayTracingMode: 0
-  m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
-  m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 0
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: -1586474775
-  m_SortingLayer: 19
-  m_SortingOrder: 0
-  m_MaskInteraction: 0
-  m_ChunkSize: {x: 32, y: 32, z: 32}
-  m_ChunkCullingBounds: {x: 0, y: 0, z: 0}
-  m_MaxChunkCount: 32
-  m_MaxFrameAge: 64
-  m_SortOrder: 0
-  m_Mode: 0
-  m_DetectChunkCullingBounds: 0
---- !u!1839735485 &1456660074
-Tilemap:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1456660067}
-  m_Enabled: 1
-  m_Tiles:
-  - first: {x: 146, y: 50, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 1
-      m_TileSpriteIndex: 1
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  - first: {x: 147, y: 50, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 0
-      m_TileSpriteIndex: 0
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  m_AnimatedTiles: {}
-  m_TileAssetArray:
-  - serializedVersion: 2
-    m_RefCount: 1
-    m_Data: {fileID: 11400000, guid: 2ce0588338f484a4d9f4954ee276a413, type: 2}
-  - serializedVersion: 2
-    m_RefCount: 1
-    m_Data: {fileID: 11400000, guid: 56eeed14e11da764792367505efd35d6, type: 2}
-  - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: 11400000, guid: 4a3af4f5af5d9f84494e7e2417ac39b6, type: 2}
-  - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: 11400000, guid: 55287867e7433ff468e4b23ab9856baa, type: 2}
-  m_TileSpriteArray:
-  - serializedVersion: 2
-    m_RefCount: 1
-    m_Data: {fileID: 219608234, guid: 43ccb5f2d136b2b44ae7f3e6a9f97231, type: 3}
-  - serializedVersion: 2
-    m_RefCount: 1
-    m_Data: {fileID: -174364125, guid: 43ccb5f2d136b2b44ae7f3e6a9f97231, type: 3}
-  - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: 399947437, guid: 43ccb5f2d136b2b44ae7f3e6a9f97231, type: 3}
-  - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: 955588907, guid: 43ccb5f2d136b2b44ae7f3e6a9f97231, type: 3}
-  m_TileMatrixArray:
-  - serializedVersion: 2
-    m_RefCount: 2
-    m_Data:
-      e00: 1
-      e01: 0
-      e02: 0
-      e03: 0
-      e10: 0
-      e11: 1
-      e12: 0
-      e13: 0
-      e20: 0
-      e21: 0
-      e22: 1
-      e23: 0
-      e30: 0
-      e31: 0
-      e32: 0
-      e33: 1
-  m_TileColorArray:
-  - serializedVersion: 2
-    m_RefCount: 2
-    m_Data: {r: 1, g: 1, b: 1, a: 1}
-  m_TileObjectToInstantiateArray: []
-  m_AnimationFrameRate: 1
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Origin: {x: 0, y: 0, z: 0}
-  m_Size: {x: 149, y: 52, z: 1}
-  m_TileAnchor: {x: 0.5, y: 0.5, z: 0}
-  m_TileOrientation: 0
-  m_TileOrientationMatrix:
-    e00: 1
-    e01: 0
-    e02: 0
-    e03: 0
-    e10: 0
-    e11: 1
-    e12: 0
-    e13: 0
-    e20: 0
-    e21: 0
-    e22: 1
-    e23: 0
-    e30: 0
-    e31: 0
-    e32: 0
-    e33: 1
 --- !u!1 &1456683221
 GameObject:
   m_ObjectHideFlags: 0
@@ -104811,6 +104133,7 @@ GameObject:
   - component: {fileID: 1476342748}
   - component: {fileID: 1476342747}
   - component: {fileID: 1476342746}
+  - component: {fileID: 1476342752}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (52)
   m_TagString: Untagged
@@ -105156,6 +104479,22 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!114 &1476342752
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1476342744}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &1480229597
 GameObject:
   m_ObjectHideFlags: 0
@@ -110365,6 +109704,7 @@ GameObject:
   - component: {fileID: 1601236086}
   - component: {fileID: 1601236085}
   - component: {fileID: 1601236084}
+  - component: {fileID: 1601236088}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (10)
   m_TagString: Untagged
@@ -110710,6 +110050,22 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &1601236088
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1601236080}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &1607665499
 GameObject:
   m_ObjectHideFlags: 0
@@ -110837,6 +110193,7 @@ GameObject:
   - component: {fileID: 1608769049}
   - component: {fileID: 1608769048}
   - component: {fileID: 1608769047}
+  - component: {fileID: 1608769051}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (9)
   m_TagString: Untagged
@@ -111182,6 +110539,22 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &1608769051
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1608769043}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &1612040467
 GameObject:
   m_ObjectHideFlags: 0
@@ -121565,6 +120938,7 @@ GameObject:
   - component: {fileID: 1660247843}
   - component: {fileID: 1660247842}
   - component: {fileID: 1660247841}
+  - component: {fileID: 1660247845}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (22)
   m_TagString: Untagged
@@ -121900,6 +121274,22 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &1660247845
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1660247837}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &1669694441
 GameObject:
   m_ObjectHideFlags: 0
@@ -122233,6 +121623,7 @@ GameObject:
   - component: {fileID: 1683587096}
   - component: {fileID: 1683587095}
   - component: {fileID: 1683587094}
+  - component: {fileID: 1683587100}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (55)
   m_TagString: Untagged
@@ -122558,6 +121949,22 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!114 &1683587100
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1683587092}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &1687679996
 GameObject:
   m_ObjectHideFlags: 0
@@ -122712,6 +122119,7 @@ GameObject:
   - component: {fileID: 1689347491}
   - component: {fileID: 1689347490}
   - component: {fileID: 1689347489}
+  - component: {fileID: 1689347493}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle
   m_TagString: Untagged
@@ -123057,6 +122465,22 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &1689347493
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1689347485}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &1694851931
 GameObject:
   m_ObjectHideFlags: 0
@@ -124793,6 +124217,7 @@ GameObject:
   - component: {fileID: 1717604633}
   - component: {fileID: 1717604632}
   - component: {fileID: 1717604631}
+  - component: {fileID: 1717604637}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (49)
   m_TagString: Untagged
@@ -125138,6 +124563,22 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!114 &1717604637
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1717604629}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &1721001661
 GameObject:
   m_ObjectHideFlags: 0
@@ -125153,6 +124594,7 @@ GameObject:
   - component: {fileID: 1721001665}
   - component: {fileID: 1721001664}
   - component: {fileID: 1721001663}
+  - component: {fileID: 1721001669}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (56)
   m_TagString: Untagged
@@ -125478,6 +124920,22 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!114 &1721001669
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1721001661}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &1724950921
 GameObject:
   m_ObjectHideFlags: 0
@@ -125780,6 +125238,7 @@ GameObject:
   - component: {fileID: 1730748240}
   - component: {fileID: 1730748239}
   - component: {fileID: 1730748238}
+  - component: {fileID: 1730748242}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (35)
   m_TagString: Untagged
@@ -126099,6 +125558,22 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &1730748242
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1730748234}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &1731315140
 GameObject:
   m_ObjectHideFlags: 0
@@ -126677,6 +126152,7 @@ GameObject:
   - component: {fileID: 1738256472}
   - component: {fileID: 1738256471}
   - component: {fileID: 1738256470}
+  - component: {fileID: 1738256474}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (31)
   m_TagString: Untagged
@@ -126990,6 +126466,22 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &1738256474
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1738256466}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &1741120474
 GameObject:
   m_ObjectHideFlags: 0
@@ -127144,6 +126636,7 @@ GameObject:
   - component: {fileID: 1745531050}
   - component: {fileID: 1745531049}
   - component: {fileID: 1745531048}
+  - component: {fileID: 1745531054}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (53)
   m_TagString: Untagged
@@ -127489,6 +126982,22 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!114 &1745531054
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1745531046}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &1761783943
 GameObject:
   m_ObjectHideFlags: 0
@@ -127799,346 +127308,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
---- !u!1 &1773466723
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1773466724}
-  - component: {fileID: 1773466730}
-  - component: {fileID: 1773466729}
-  - component: {fileID: 1773466728}
-  - component: {fileID: 1773466727}
-  - component: {fileID: 1773466726}
-  - component: {fileID: 1773466725}
-  m_Layer: 3
-  m_Name: A2_Vertical Obstacle (42)
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1773466724
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1773466723}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 6.49, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1441694099}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!251 &1773466725
-PlatformEffector2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1773466723}
-  m_Enabled: 1
-  m_UseColliderMask: 1
-  m_ColliderMask:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_RotationalOffset: 0
-  m_UseOneWay: 1
-  m_UseOneWayGrouping: 1
-  m_SurfaceArc: 140
-  m_UseSideFriction: 0
-  m_UseSideBounce: 0
-  m_SideArc: 1
---- !u!66 &1773466726
-CompositeCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1773466723}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 0
-  m_UsedByEffector: 1
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_GeometryType: 0
-  m_GenerationType: 0
-  m_EdgeRadius: 0
-  m_ColliderPaths:
-  - m_Collider: {fileID: 1773466727}
-    m_ColliderPaths:
-    - - X: 1480000000
-        Y: 510000000
-      - X: 1460000000
-        Y: 510000000
-      - X: 1460000000
-        Y: 500000000
-      - X: 1480000000
-        Y: 500000000
-  m_CompositePaths:
-    m_Paths:
-    - - {x: 147.99997, y: 50}
-      - {x: 147.99997, y: 51}
-      - {x: 146, y: 50.999973}
-      - {x: 146.00003, y: 50}
-  m_VertexDistance: 0.0005
-  m_OffsetDistance: 0.00005
-  m_UseDelaunayMesh: 0
-  m_CompositeGameObject: {fileID: 1773466723}
---- !u!19719996 &1773466727
-TilemapCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1773466723}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 0
-  m_UsedByEffector: 0
-  m_CompositeOperation: 1
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_MaximumTileChangeCount: 1000
-  m_ExtrusionFactor: 0
-  m_UseDelaunayMesh: 0
---- !u!50 &1773466728
-Rigidbody2D:
-  serializedVersion: 5
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1773466723}
-  m_BodyType: 2
-  m_Simulated: 1
-  m_UseFullKinematicContacts: 0
-  m_UseAutoMass: 0
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_GravityScale: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_Interpolate: 0
-  m_SleepingMode: 1
-  m_CollisionDetection: 0
-  m_Constraints: 0
---- !u!483693784 &1773466729
-TilemapRenderer:
-  serializedVersion: 2
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1773466723}
-  m_Enabled: 1
-  m_CastShadows: 0
-  m_ReceiveShadows: 0
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 0
-  m_ReflectionProbeUsage: 0
-  m_RayTracingMode: 0
-  m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
-  m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 0
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: -1586474775
-  m_SortingLayer: 19
-  m_SortingOrder: 0
-  m_MaskInteraction: 0
-  m_ChunkSize: {x: 32, y: 32, z: 32}
-  m_ChunkCullingBounds: {x: 0, y: 0, z: 0}
-  m_MaxChunkCount: 32
-  m_MaxFrameAge: 64
-  m_SortOrder: 0
-  m_Mode: 0
-  m_DetectChunkCullingBounds: 0
---- !u!1839735485 &1773466730
-Tilemap:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1773466723}
-  m_Enabled: 1
-  m_Tiles:
-  - first: {x: 146, y: 50, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 1
-      m_TileSpriteIndex: 1
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  - first: {x: 147, y: 50, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 3
-      m_TileSpriteIndex: 3
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  m_AnimatedTiles: {}
-  m_TileAssetArray:
-  - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: 11400000, guid: 2ce0588338f484a4d9f4954ee276a413, type: 2}
-  - serializedVersion: 2
-    m_RefCount: 1
-    m_Data: {fileID: 11400000, guid: 56eeed14e11da764792367505efd35d6, type: 2}
-  - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: 11400000, guid: 4a3af4f5af5d9f84494e7e2417ac39b6, type: 2}
-  - serializedVersion: 2
-    m_RefCount: 1
-    m_Data: {fileID: 11400000, guid: 55287867e7433ff468e4b23ab9856baa, type: 2}
-  m_TileSpriteArray:
-  - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: 219608234, guid: 43ccb5f2d136b2b44ae7f3e6a9f97231, type: 3}
-  - serializedVersion: 2
-    m_RefCount: 1
-    m_Data: {fileID: -174364125, guid: 43ccb5f2d136b2b44ae7f3e6a9f97231, type: 3}
-  - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: 399947437, guid: 43ccb5f2d136b2b44ae7f3e6a9f97231, type: 3}
-  - serializedVersion: 2
-    m_RefCount: 1
-    m_Data: {fileID: 955588907, guid: 43ccb5f2d136b2b44ae7f3e6a9f97231, type: 3}
-  m_TileMatrixArray:
-  - serializedVersion: 2
-    m_RefCount: 2
-    m_Data:
-      e00: 1
-      e01: 0
-      e02: 0
-      e03: 0
-      e10: 0
-      e11: 1
-      e12: 0
-      e13: 0
-      e20: 0
-      e21: 0
-      e22: 1
-      e23: 0
-      e30: 0
-      e31: 0
-      e32: 0
-      e33: 1
-  m_TileColorArray:
-  - serializedVersion: 2
-    m_RefCount: 2
-    m_Data: {r: 1, g: 1, b: 1, a: 1}
-  m_TileObjectToInstantiateArray: []
-  m_AnimationFrameRate: 1
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Origin: {x: 0, y: 0, z: 0}
-  m_Size: {x: 148, y: 52, z: 1}
-  m_TileAnchor: {x: 0.5, y: 0.5, z: 0}
-  m_TileOrientation: 0
-  m_TileOrientationMatrix:
-    e00: 1
-    e01: 0
-    e02: 0
-    e03: 0
-    e10: 0
-    e11: 1
-    e12: 0
-    e13: 0
-    e20: 0
-    e21: 0
-    e22: 1
-    e23: 0
-    e30: 0
-    e31: 0
-    e32: 0
-    e33: 1
 --- !u!1 &1774967352
 GameObject:
   m_ObjectHideFlags: 0
@@ -132093,6 +131262,7 @@ GameObject:
   - component: {fileID: 1838639446}
   - component: {fileID: 1838639445}
   - component: {fileID: 1838639444}
+  - component: {fileID: 1838639448}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (15)
   m_TagString: Untagged
@@ -132428,6 +131598,22 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &1838639448
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1838639440}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &1838693614
 GameObject:
   m_ObjectHideFlags: 0
@@ -132443,6 +131629,7 @@ GameObject:
   - component: {fileID: 1838693618}
   - component: {fileID: 1838693617}
   - component: {fileID: 1838693616}
+  - component: {fileID: 1838693622}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (61)
   m_TagString: Untagged
@@ -132533,36 +131720,12 @@ CompositeCollider2D:
         Y: 540000000
       - X: 1430000000
         Y: 540000000
-    - - X: 1450000000
-        Y: 530000000
-      - X: 1420000000
-        Y: 530000000
-      - X: 1420000000
-        Y: 520000000
-      - X: 1450000000
-        Y: 520000000
-    - - X: 1490000000
-        Y: 510000000
-      - X: 1460000000
-        Y: 510000000
-      - X: 1460000000
-        Y: 500000000
-      - X: 1490000000
-        Y: 500000000
   m_CompositePaths:
     m_Paths:
     - - {x: 142.99997, y: 54}
       - {x: 142.99997, y: 55}
       - {x: 138, y: 54.99997}
       - {x: 138.00003, y: 54}
-    - - {x: 144.99997, y: 52}
-      - {x: 144.99997, y: 53}
-      - {x: 142, y: 52.999973}
-      - {x: 142.00003, y: 52}
-    - - {x: 148.99997, y: 50}
-      - {x: 148.99997, y: 51}
-      - {x: 146, y: 50.999973}
-      - {x: 146.00003, y: 50}
   m_VertexDistance: 0.0005
   m_OffsetDistance: 0.00005
   m_UseDelaunayMesh: 0
@@ -132697,66 +131860,6 @@ Tilemap:
   m_GameObject: {fileID: 1838693614}
   m_Enabled: 1
   m_Tiles:
-  - first: {x: 146, y: 50, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 1
-      m_TileSpriteIndex: 1
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  - first: {x: 147, y: 50, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 0
-      m_TileSpriteIndex: 0
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  - first: {x: 148, y: 50, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 3
-      m_TileSpriteIndex: 3
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  - first: {x: 142, y: 52, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 1
-      m_TileSpriteIndex: 1
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  - first: {x: 143, y: 52, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 0
-      m_TileSpriteIndex: 0
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  - first: {x: 144, y: 52, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 3
-      m_TileSpriteIndex: 3
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
   - first: {x: 138, y: 54, z: 0}
     second:
       serializedVersion: 2
@@ -132810,33 +131913,33 @@ Tilemap:
   m_AnimatedTiles: {}
   m_TileAssetArray:
   - serializedVersion: 2
-    m_RefCount: 3
+    m_RefCount: 1
     m_Data: {fileID: 11400000, guid: 2ce0588338f484a4d9f4954ee276a413, type: 2}
   - serializedVersion: 2
-    m_RefCount: 3
+    m_RefCount: 1
     m_Data: {fileID: 11400000, guid: 56eeed14e11da764792367505efd35d6, type: 2}
   - serializedVersion: 2
     m_RefCount: 2
     m_Data: {fileID: 11400000, guid: 4a3af4f5af5d9f84494e7e2417ac39b6, type: 2}
   - serializedVersion: 2
-    m_RefCount: 3
+    m_RefCount: 1
     m_Data: {fileID: 11400000, guid: 55287867e7433ff468e4b23ab9856baa, type: 2}
   m_TileSpriteArray:
   - serializedVersion: 2
-    m_RefCount: 3
+    m_RefCount: 1
     m_Data: {fileID: 219608234, guid: 43ccb5f2d136b2b44ae7f3e6a9f97231, type: 3}
   - serializedVersion: 2
-    m_RefCount: 3
+    m_RefCount: 1
     m_Data: {fileID: -174364125, guid: 43ccb5f2d136b2b44ae7f3e6a9f97231, type: 3}
   - serializedVersion: 2
     m_RefCount: 2
     m_Data: {fileID: 399947437, guid: 43ccb5f2d136b2b44ae7f3e6a9f97231, type: 3}
   - serializedVersion: 2
-    m_RefCount: 3
+    m_RefCount: 1
     m_Data: {fileID: 955588907, guid: 43ccb5f2d136b2b44ae7f3e6a9f97231, type: 3}
   m_TileMatrixArray:
   - serializedVersion: 2
-    m_RefCount: 11
+    m_RefCount: 5
     m_Data:
       e00: 1
       e01: 0
@@ -132856,7 +131959,7 @@ Tilemap:
       e33: 1
   m_TileColorArray:
   - serializedVersion: 2
-    m_RefCount: 11
+    m_RefCount: 5
     m_Data: {r: 1, g: 1, b: 1, a: 1}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
@@ -132882,6 +131985,22 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!114 &1838693622
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1838693614}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &1850915900
 GameObject:
   m_ObjectHideFlags: 0
@@ -135295,8 +134414,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8d967da5a4d9e450db324ab8973bf199, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NormalWaterHazard
-  waterDeathClip: {fileID: 0}
-  sfxMixerGroup: {fileID: 0}
+  waterDeathClip: {fileID: 8300000, guid: 392c1feec9cb14575b29edc6aee0d3ae, type: 3}
+  sfxMixerGroup: {fileID: -6254287985851146705, guid: df11f2192c8774978b1224b3edb69b23, type: 2}
   deathVolume: 0.9
 --- !u!114 &1903380408
 MonoBehaviour:
@@ -135466,6 +134585,7 @@ GameObject:
   - component: {fileID: 1904384049}
   - component: {fileID: 1904384048}
   - component: {fileID: 1904384047}
+  - component: {fileID: 1904384053}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (60)
   m_TagString: Untagged
@@ -135556,24 +134676,12 @@ CompositeCollider2D:
         Y: 450000000
       - X: 1510000000
         Y: 450000000
-    - - X: 1440000000
-        Y: 440000000
-      - X: 1410000000
-        Y: 440000000
-      - X: 1410000000
-        Y: 430000000
-      - X: 1440000000
-        Y: 430000000
   m_CompositePaths:
     m_Paths:
     - - {x: 150.99997, y: 45}
       - {x: 150.99997, y: 46}
       - {x: 147, y: 45.999973}
       - {x: 147.00003, y: 45}
-    - - {x: 143.99997, y: 43}
-      - {x: 143.99997, y: 44}
-      - {x: 141, y: 43.999973}
-      - {x: 141.00003, y: 43}
   m_VertexDistance: 0.0005
   m_OffsetDistance: 0.00005
   m_UseDelaunayMesh: 0
@@ -135708,36 +134816,6 @@ Tilemap:
   m_GameObject: {fileID: 1904384045}
   m_Enabled: 1
   m_Tiles:
-  - first: {x: 141, y: 43, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 1
-      m_TileSpriteIndex: 1
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  - first: {x: 142, y: 43, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 2
-      m_TileSpriteIndex: 2
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  - first: {x: 143, y: 43, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 3
-      m_TileSpriteIndex: 3
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
   - first: {x: 147, y: 45, z: 0}
     second:
       serializedVersion: 2
@@ -135784,30 +134862,30 @@ Tilemap:
     m_RefCount: 1
     m_Data: {fileID: 11400000, guid: 4a3af4f5af5d9f84494e7e2417ac39b6, type: 2}
   - serializedVersion: 2
-    m_RefCount: 2
+    m_RefCount: 1
     m_Data: {fileID: 11400000, guid: 56eeed14e11da764792367505efd35d6, type: 2}
   - serializedVersion: 2
-    m_RefCount: 2
+    m_RefCount: 1
     m_Data: {fileID: 11400000, guid: 2ce0588338f484a4d9f4954ee276a413, type: 2}
   - serializedVersion: 2
-    m_RefCount: 2
+    m_RefCount: 1
     m_Data: {fileID: 11400000, guid: 55287867e7433ff468e4b23ab9856baa, type: 2}
   m_TileSpriteArray:
   - serializedVersion: 2
     m_RefCount: 1
     m_Data: {fileID: 399947437, guid: 43ccb5f2d136b2b44ae7f3e6a9f97231, type: 3}
   - serializedVersion: 2
-    m_RefCount: 2
+    m_RefCount: 1
     m_Data: {fileID: -174364125, guid: 43ccb5f2d136b2b44ae7f3e6a9f97231, type: 3}
   - serializedVersion: 2
-    m_RefCount: 2
+    m_RefCount: 1
     m_Data: {fileID: 219608234, guid: 43ccb5f2d136b2b44ae7f3e6a9f97231, type: 3}
   - serializedVersion: 2
-    m_RefCount: 2
+    m_RefCount: 1
     m_Data: {fileID: 955588907, guid: 43ccb5f2d136b2b44ae7f3e6a9f97231, type: 3}
   m_TileMatrixArray:
   - serializedVersion: 2
-    m_RefCount: 7
+    m_RefCount: 4
     m_Data:
       e00: 1
       e01: 0
@@ -135827,7 +134905,7 @@ Tilemap:
       e33: 1
   m_TileColorArray:
   - serializedVersion: 2
-    m_RefCount: 7
+    m_RefCount: 4
     m_Data: {r: 1, g: 1, b: 1, a: 1}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
@@ -135853,6 +134931,22 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!114 &1904384053
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1904384045}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &1909421331
 GameObject:
   m_ObjectHideFlags: 0
@@ -138667,6 +137761,7 @@ GameObject:
   - component: {fileID: 1918403008}
   - component: {fileID: 1918403007}
   - component: {fileID: 1918403006}
+  - component: {fileID: 1918403010}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (24)
   m_TagString: Untagged
@@ -139012,6 +138107,22 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &1918403010
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1918403002}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &1919971106
 GameObject:
   m_ObjectHideFlags: 0
@@ -146933,6 +146044,7 @@ GameObject:
   - component: {fileID: 2015284304}
   - component: {fileID: 2015284303}
   - component: {fileID: 2015284302}
+  - component: {fileID: 2015284308}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (48)
   m_TagString: Untagged
@@ -147258,6 +146370,22 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!114 &2015284308
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2015284300}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &2031034414
 GameObject:
   m_ObjectHideFlags: 0
@@ -147421,6 +146549,7 @@ GameObject:
   - component: {fileID: 2031332857}
   - component: {fileID: 2031332856}
   - component: {fileID: 2031332855}
+  - component: {fileID: 2031332859}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (27)
   m_TagString: Untagged
@@ -147766,6 +146895,22 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &2031332859
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2031332851}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &2033392162
 GameObject:
   m_ObjectHideFlags: 0
@@ -148376,6 +147521,7 @@ GameObject:
   - component: {fileID: 2050606087}
   - component: {fileID: 2050606086}
   - component: {fileID: 2050606085}
+  - component: {fileID: 2050606089}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (23)
   m_TagString: Untagged
@@ -148721,6 +147867,22 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &2050606089
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2050606081}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &2053119821
 GameObject:
   m_ObjectHideFlags: 0
@@ -149277,6 +148439,7 @@ GameObject:
   - component: {fileID: 2070232861}
   - component: {fileID: 2070232860}
   - component: {fileID: 2070232859}
+  - component: {fileID: 2070232865}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (57)
   m_TagString: Untagged
@@ -149612,6 +148775,22 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!114 &2070232865
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2070232857}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &2077722489
 GameObject:
   m_ObjectHideFlags: 0
@@ -152282,6 +151461,7 @@ GameObject:
   - component: {fileID: 2091092058}
   - component: {fileID: 2091092057}
   - component: {fileID: 2091092056}
+  - component: {fileID: 2091092060}
   m_Layer: 3
   m_Name: A2_Vertical Obstacle (26)
   m_TagString: Untagged
@@ -152627,6 +151807,22 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &2091092060
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2091092052}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9097ee6dc274218b0961326c93a8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DissappearingPlatform
+  timeBeforeDissapear: 1
+  timeBeforeReappear: 3
+  shakeAmount: 0.06
+  warningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
 --- !u!1 &2092845160
 GameObject:
   m_ObjectHideFlags: 0

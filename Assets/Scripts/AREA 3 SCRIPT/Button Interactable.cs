@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.Events;
 
 public class ButtonInteractable : MonoBehaviour
 {
@@ -13,6 +14,12 @@ public class ButtonInteractable : MonoBehaviour
     public bool isActivated = false;
     public KeyCode interactKey = KeyCode.E;
     public float pressedYOffset = 0.05f;
+    [Tooltip("If true, button stays pressed once activated instead of toggling off")]
+    public bool stayPressedOnceActivated = true;
+
+    [Header("Linked Door & Events")]
+    public RedLaserDoor targetDoor;
+    public UnityEvent onButtonPressed;
 
     private bool isPlayerInRange = false;
     private Vector3 unpressedLocalPos;
@@ -36,15 +43,18 @@ public class ButtonInteractable : MonoBehaviour
         }
     }
 
-
     public void PressButton()
     {
+        if (stayPressedOnceActivated && isActivated) return;
+
         isActivated = !isActivated;
         UpdateSprite();
 
         if (isActivated)
         {
             Debug.Log("Button pressed!");
+            if (targetDoor != null) targetDoor.OpenDoor();
+            onButtonPressed?.Invoke();
         }
         else
         {
@@ -54,15 +64,15 @@ public class ButtonInteractable : MonoBehaviour
 
     private void UpdateSprite()
     {
-        if(spriteRenderer == null) return;
+        if (spriteRenderer == null) return;
 
-        if(buttonPressedSprite != null || buttonUnpressedSprite != null)
+        if (buttonPressedSprite != null || buttonUnpressedSprite != null)
         {
             spriteRenderer.sprite = isActivated ? buttonPressedSprite : buttonUnpressedSprite;
         }
         else
         {
-            if(isActivated)
+            if (isActivated)
             {
                 transform.localScale = unpressedLocalPos + new Vector3(0, pressedYOffset, 0);
             }
@@ -70,17 +80,16 @@ public class ButtonInteractable : MonoBehaviour
             {
                 transform.localScale = unpressedLocalPos;
             }
-    }
+        }
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if(collision.CompareTag("Player")) isPlayerInRange = true;
+        if (collision.CompareTag("Player")) isPlayerInRange = true;
     }
 
     private void OnTriggerExit2D(Collider2D collision)
     {
-        if(collision.CompareTag("Player")) isPlayerInRange = false;
+        if (collision.CompareTag("Player")) isPlayerInRange = false;
     }
-
 }

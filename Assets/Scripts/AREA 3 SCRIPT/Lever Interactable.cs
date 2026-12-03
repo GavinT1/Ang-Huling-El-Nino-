@@ -1,5 +1,6 @@
 using System.Collections;
 using UnityEngine;
+using UnityEngine.Events;
 
 public class LeverInteractable : MonoBehaviour
 {
@@ -13,6 +14,20 @@ public class LeverInteractable : MonoBehaviour
     [Header("settings")]
     public bool isActivated = false;
     public KeyCode ineractKey = KeyCode.E;
+    [Tooltip("If true, lever stays on once pulled so the monitor stays green")]
+    public bool stayActivatedOncePulled = true;
+
+    [Header("Top Control Room Monitor")]
+    [Tooltip("Drag the corresponding black screen SpriteRenderer from the top room here")]
+    public SpriteRenderer targetMonitorRenderer;
+    [Tooltip("Optional: Assign a green screen sprite, or leave empty to tint green")]
+    public Sprite greenMonitorSprite;
+    public Color activeScreenColor = new Color(0.15f, 0.95f, 0.35f, 1f);
+    public Color inactiveScreenColor = new Color(0.1f, 0.1f, 0.1f, 1f);
+
+    [Header("Optional Puzzle Manager & Events")]
+    public Area3PuzzleManager puzzleManager;
+    public UnityEvent onLeverActivated;
 
     private bool isPlayerInRange = false;
     private Vector3 originalScale;
@@ -26,6 +41,7 @@ public class LeverInteractable : MonoBehaviour
 
         originalScale = transform.localScale;
         UpdateSprite();
+        UpdateMonitor();
     }
 
     private void Update()
@@ -38,8 +54,11 @@ public class LeverInteractable : MonoBehaviour
 
     public void ToggleLever()
     {
+        if (stayActivatedOncePulled && isActivated) return;
+
         isActivated = !isActivated;
         UpdateSprite();
+        UpdateMonitor();
 
         StopAllCoroutines();
         StartCoroutine(PunchScaleEffect());
@@ -47,6 +66,8 @@ public class LeverInteractable : MonoBehaviour
         if (isActivated)
         {
             Debug.Log("Lever activated!");
+            if (puzzleManager != null) puzzleManager.NotifyLeverActivated();
+            onLeverActivated?.Invoke();
         }
         else
         {
@@ -56,10 +77,30 @@ public class LeverInteractable : MonoBehaviour
 
     private void UpdateSprite()
     {
-        
         if (spriteRenderer == null) return;
-
         spriteRenderer.flipX = isActivated;
+    }
+
+    private void UpdateMonitor()
+    {
+        if (targetMonitorRenderer == null) return;
+
+        if (isActivated)
+        {
+            if (greenMonitorSprite != null)
+            {
+                targetMonitorRenderer.sprite = greenMonitorSprite;
+                targetMonitorRenderer.color = Color.white;
+            }
+            else
+            {
+                targetMonitorRenderer.color = activeScreenColor;
+            }
+        }
+        else
+        {
+            targetMonitorRenderer.color = inactiveScreenColor;
+        }
     }
 
     private IEnumerator PunchScaleEffect()

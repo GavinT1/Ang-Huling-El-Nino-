@@ -11,20 +11,13 @@ public class CheckpointManager : MonoBehaviour
 
     private void Awake()
     {
-        if (Instance == null)
-        {
-            Instance = this;
-            DontDestroyOnLoad(gameObject);
-        }
-        else
-        {
-            Destroy(gameObject);
-        }
+        // Always point Instance to the active scene's CheckpointManager without DontDestroyOnLoad
+        Instance = this;
     }
 
     private void Start()
     {
-        if (defaultSpawnPoint !=null)
+        if (defaultSpawnPoint != null)
         {
             currentCheckpointPosition = defaultSpawnPoint.position;
             hasCheckpoint = true;
@@ -44,7 +37,7 @@ public class CheckpointManager : MonoBehaviour
         {
             return currentCheckpointPosition;
         }
-        return defaultSpawnPoint !=null ? defaultSpawnPoint.position: Vector3.zero;
+        return defaultSpawnPoint != null ? defaultSpawnPoint.position : Vector3.zero;
     }
 
     public bool HasReachedCheckpoint()
@@ -54,7 +47,6 @@ public class CheckpointManager : MonoBehaviour
 
     public Vector3 GetDefaultSpawnPosition()
     {
-        return defaultSpawnPoint !=null ? defaultSpawnPoint.position : Vector3.zero;
+        return defaultSpawnPoint != null ? defaultSpawnPoint.position : Vector3.zero;
     }
 }
-

@@ -9796,7 +9796,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: " \nNangangailangan ng garapon ang Lokal na Pamahalaan upang mangolekta at maitago ang mga tubig para sa komunidad. Kung may natagpuan kayong garapon, maaring  idala niyo po sa evacuation center."
+  m_text: '
+
+    Lahat ay inaabisuhan na magsilikas na dahil sa tuloy tuloy na pag ulan na nararanasan sa ating barangay at mga karatig na lugar. Hinihikayat ang lahat na na mag evacuate na sa evacuation center para sa kaligtasan ng bawat isa. '
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 57a12210d9c2445a4a719fa2f5fa6ba2, type: 2}
   m_sharedMaterial: {fileID: 6117849893819428939, guid: 57a12210d9c2445a4a719fa2f5fa6ba2, type: 2}
@@ -35636,6 +35638,7 @@ RectTransform:
   - {fileID: 265034059}
   - {fileID: 1872213335}
   - {fileID: 321634020}
+  - {fileID: 510561634}
   - {fileID: 470246252}
   - {fileID: 727529901}
   - {fileID: 2109299344}
@@ -38963,7 +38966,6 @@ RectTransform:
   - {fileID: 2127128126}
   - {fileID: 730477535}
   - {fileID: 979907671}
-  - {fileID: 510561634}
   m_Father: {fileID: 389958744}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
@@ -40084,12 +40086,12 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1990485589}
-  m_Father: {fileID: 470246252}
+  m_Father: {fileID: 389958744}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 840.85004, y: -106.536835}
-  m_SizeDelta: {x: 218.30103, y: 507.07367}
+  m_AnchoredPosition: {x: 380.84998, y: 0.21313477}
+  m_SizeDelta: {x: -761.699, y: -0.4263916}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &510561635
 MonoBehaviour:
@@ -77303,7 +77305,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'PANAWAGAN! '
+  m_text: PAALALA!
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 57a12210d9c2445a4a719fa2f5fa6ba2, type: 2}
   m_sharedMaterial: {fileID: 6117849893819428939, guid: 57a12210d9c2445a4a719fa2f5fa6ba2, type: 2}
@@ -143540,11 +143542,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NoticeBoardInteract
   interactPrompt: {fileID: 1506757010}
   inspectPromptAnim: {fileID: 1506757011}
-  backgroundPanel: {fileID: 0}
-  notePanel: {fileID: 0}
+  backgroundPanel: {fileID: 510561633}
+  notePanel: {fileID: 1990485588}
   interactKey: 101
   interactRadius: 4
-  playerTransform: {fileID: 0}
+  playerTransform: {fileID: 348772124}
   openSoundClip: {fileID: 8300000, guid: 14f51d503b3824b72a4fd9b0c4ea44ff, type: 3}
   closeSoundClip: {fileID: 8300000, guid: 14f51d503b3824b72a4fd9b0c4ea44ff, type: 3}
   soundVolume: 0.8
@@ -143553,7 +143555,7 @@ MonoBehaviour:
   closeDuration: 0.18
   overshootMultiplier: 1.06
   unrollFromTop: 0
-  targetVcam: {fileID: 0}
+  targetVcam: {fileID: 924016775}
   nearBoardZoom: -0.8
   readingZoomOut: 2.75
   zoomSpeed: 4

@@ -3861,7 +3861,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'PANAWAGAN! '
+  m_text: 'MAINTENANCE '
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 57a12210d9c2445a4a719fa2f5fa6ba2, type: 2}
   m_sharedMaterial: {fileID: 6117849893819428939, guid: 57a12210d9c2445a4a719fa2f5fa6ba2, type: 2}
@@ -38887,7 +38887,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 21, y: 19.4}
+  m_AnchoredPosition: {x: 21, y: -27}
   m_SizeDelta: {x: 698.678, y: 315.1083}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &600485569
@@ -38910,7 +38910,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: " \nNangangailangan ng garapon ang Lokal na Pamahalaan upang mangolekta at maitago ang mga tubig para sa komunidad. Kung may natagpuan kayong garapon, maaring  idala niyo po sa evacuation center."
+  m_text: 'Ang Agua Corporation Water Treatment Plant ay kasalukuyang under maintenance. Ang main control room ng water treatment plant ay kasalukuyang hindi gumagana.Dahil dito, ang serbisyo ng AGUA Corporation ay nakahinto. '
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 57a12210d9c2445a4a719fa2f5fa6ba2, type: 2}
   m_sharedMaterial: {fileID: 6117849893819428939, guid: 57a12210d9c2445a4a719fa2f5fa6ba2, type: 2}
@@ -42397,7 +42397,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 79a90184bca5c473d86bb0094ea91592, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ConsoleSceneInteractable
-  nextSceneName: Area4
+  nextSceneName: Ending Cutscene
   interactKey: 101
   requireAllLeversActivated: 1
   requiredLevers: []
@@ -81443,6 +81443,61 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!1 &1967830609
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1967830611}
+  - component: {fileID: 1967830610}
+  m_Layer: 0
+  m_Name: SceneTransitionManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1967830610
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1967830609}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 913a87f25f7d04f9597819a0c8303307, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SceneTransitionManager
+  style: 0
+  transitionColor: {r: 0, g: 0, b: 0, a: 1}
+  closeDuration: 0.85
+  holdDuration: 0.75
+  openDuration: 0.85
+  showTitleCard: 1
+  titleFont: {fileID: 11400000, guid: 57a12210d9c2445a4a719fa2f5fa6ba2, type: 2}
+  subtitleFont: {fileID: 11400000, guid: 57a12210d9c2445a4a719fa2f5fa6ba2, type: 2}
+  defaultTitle: FINALE
+  defaultSubtitle: CUTSCENE
+  fadeAudioDuringTransition: 1
+--- !u!4 &1967830611
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1967830609}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 233.77144, y: 106.00799, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1976301132
 GameObject:
   m_ObjectHideFlags: 0
@@ -85752,3 +85807,4 @@ SceneRoots:
   - {fileID: 518039594}
   - {fileID: 1063085248}
   - {fileID: 947906503}
+  - {fileID: 1967830611}

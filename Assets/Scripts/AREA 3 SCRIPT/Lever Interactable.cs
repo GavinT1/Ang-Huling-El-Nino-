@@ -67,6 +67,7 @@ public class LeverInteractable : MonoBehaviour
         {
             Debug.Log("Lever activated!");
             if (puzzleManager != null) puzzleManager.NotifyLeverActivated();
+            if (QuestObjectiveTracker.Instance != null) QuestObjectiveTracker.Instance.RegisterLeverActivated();
             onLeverActivated?.Invoke();
         }
         else

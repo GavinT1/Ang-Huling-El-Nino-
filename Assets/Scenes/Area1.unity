@@ -38885,6 +38885,11 @@ MonoBehaviour:
   isActivated: 0
   interactKey: 101
   pressedYOffset: 0.05
+  stayPressedOnceActivated: 1
+  targetDoor: {fileID: 0}
+  onButtonPressed:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!61 &605501777
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -82774,6 +82779,15 @@ MonoBehaviour:
   leverOffSprite: {fileID: -545409096982013404, guid: 5466e69fa661a4b9bb13e8554083c561, type: 3}
   isActivated: 0
   ineractKey: 101
+  stayActivatedOncePulled: 1
+  targetMonitorRenderer: {fileID: 0}
+  greenMonitorSprite: {fileID: 0}
+  activeScreenColor: {r: 0.15, g: 0.95, b: 0.35, a: 1}
+  inactiveScreenColor: {r: 0.1, g: 0.1, b: 0.1, a: 1}
+  puzzleManager: {fileID: 0}
+  onLeverActivated:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!61 &1208737464
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -87319,6 +87333,11 @@ MonoBehaviour:
   isActivated: 0
   interactKey: 101
   pressedYOffset: 0.05
+  stayPressedOnceActivated: 1
+  targetDoor: {fileID: 0}
+  onButtonPressed:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!61 &1228388704
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -92256,6 +92275,15 @@ MonoBehaviour:
   leverOffSprite: {fileID: -545409096982013404, guid: 5466e69fa661a4b9bb13e8554083c561, type: 3}
   isActivated: 0
   ineractKey: 101
+  stayActivatedOncePulled: 1
+  targetMonitorRenderer: {fileID: 0}
+  greenMonitorSprite: {fileID: 0}
+  activeScreenColor: {r: 0.15, g: 0.95, b: 0.35, a: 1}
+  inactiveScreenColor: {r: 0.1, g: 0.1, b: 0.1, a: 1}
+  puzzleManager: {fileID: 0}
+  onLeverActivated:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!61 &1342734395
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -163864,7 +163892,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: 0, y: 0, z: -330.01047, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -164597,11 +164625,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 652059b28feb14d7ab6e74bcbaa19139, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::QuestObjectiveTracker
+  areaMode: 0
   objectiveTitleText: {fileID: 1917357376}
   objectiveSubText: {fileID: 1866688875}
   playerTransform: {fileID: 908072476}
   noticeBoardTarget: {fileID: 268948260}
   exitTarget: {fileID: 1356255402}
+  requiredLevers: 2
   waypointDiamond: {fileID: 0}
 --- !u!114 &1887049264
 MonoBehaviour:
@@ -166039,7 +166069,7 @@ TilemapRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
-  m_ChunkCullingBounds: {x: 0, y: 0, z: 0}
+  m_ChunkCullingBounds: {x: 0.3888889, y: 0.3888889, z: 0}
   m_MaxChunkCount: 32
   m_MaxFrameAge: 64
   m_SortOrder: 0
